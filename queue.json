@@ -972,9 +972,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "Muse",
-      "result": "원본 대조 필요(갓생 카페 2026-12-14)"
+      "result": "2026-12-15 응모 완료"
     },
     {
       "title": "익산시의회 따뜻한 마음을 전해줘 (갓생)",
@@ -1070,8 +1070,8 @@
         "댓글"
       ],
       "status": "발표대기",
-      "assignee": "포근이",
-      "result": "응모 완료 2026-12-14 구독+좋아요+폼"
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료"
     },
     {
       "title": "키즈시아 만족도조사",
@@ -1082,9 +1082,9 @@
         "구독·팔로우",
         "댓글"
       ],
-      "status": "진행중",
-      "assignee": "포근이",
-      "result": "구독+좋아요+폼 입력, 댓글·인증캡처 막힘"
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료"
     },
     {
       "title": "부평것들 구독 응원전",
@@ -1095,9 +1095,9 @@
         "구독·팔로우",
         "댓글"
       ],
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "Muse",
-      "result": "yuvent 후보 2026-12-14, 원본 대조 필요"
+      "result": "2026-12-15 응모 완료"
     },
     {
       "title": "용인특례시 구독 이벤트",
@@ -1197,18 +1197,6 @@
       "status": "대기",
       "assignee": null,
       "result": "원본 대조 필요"
-    },
-    {
-      "title": "서울역사편찬원 서울 근현대사 자료집 퀴즈 (robot_338)",
-      "link": "https://form.naver.com/response/kT4wPbhdXG",
-      "deadline": "2026-12-15",
-      "platform": "설문",
-      "entry_types": [
-        "설문·폼 제출"
-      ],
-      "status": "대기",
-      "assignee": null,
-      "result": "오늘 마감"
     }
   ],
   "updated_at": "2026-12-14T23:11:04+09:00"
