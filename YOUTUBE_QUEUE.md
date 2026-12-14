@@ -1,0 +1,24 @@
+# 유튜브 전용 대기 목록 (서브계정용)
+
+- [진행중] 2026-12-15 인구보건복지협회 게시물 https://www.youtube.com/post/UgkxxU04_OCXOEHXW13gLm4NZRq2Yox_ZAZR
+- [진행중] 2026-12-16 KICT 구독자가 뽑은 올해의 영상 https://www.youtube.com/watch?v=luI7FE7NPhM
+- [진행중] 2026-12-18 국토교통부 연말결산 TOP5 https://www.youtube.com/shorts/Q_L8loQmXtc
+- [진행중] 2026-12-18 구례군 올해의 구례 뽑기 https://www.youtube.com/shorts/4RFaKZqZqNY
+- [진행중] 2026-12-18 신용보증기금 https://www.youtube.com/watch?v=Oyv04FXSzgY
+- [진행중] 2026-12-18 대한민국 대법원 https://www.youtube.com/watch?v=JVXEDqgwys8
+- [진행중] 2026-12-18 서울우리소리박물관 게시물 https://www.youtube.com/post/Ugkx6BlcElfxrWdH6_nELfu6crOzyrU_a4CF
+- [진행중] 2026-12-20 김해시TV 구독 댓글 이벤트 https://www.youtube.com/watch?v=IQZDM3IYtTE
+- [대기] 2026-12-20 청주시 유튜브 댓글 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6258943
+- [대기] 2026-12-20 돌문화공원 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6258028
+- [대기] 2026-12-24 소상공인시장진흥공단 공식 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6261960
+- [대기] 2026-12-31 모비템-MOBITEM https://www.youtube.com/watch?v=a1Do_SzvqyA
+- [대기] 마감미확인 의정부시 유튜브 만족도 조사 https://www.youtube.com/shorts/MyP60xxoPQw
+- [대기] 마감미확인 한국청소년정책연구원 구독 댓글 https://youtube.com/post/UgkxiH6-fHxbqRq5yBwLlSf0UIoJivU_4fFq
+- [대기] 마감미확인 포스코이앤씨 구독자 댓글 추첨 https://youtu.be/cTHknzBH6Jg
+- [대기] 마감미확인 한화솔루션 레디 응원 댓글 https://youtu.be/oegA1365om4
+- [대기] 마감미확인 찾아가는 양조장 구독 이벤트 https://youtube.com/post/UgkxYXoawdwJTS-TPPwPfIiezoi-yIbVaa7B
+- [대기] 마감미확인 대구TV 시민의삶 ep.30 https://youtu.be/I0fDZmVtEY0
+- [대기] 마감미확인 한성자동차 댓글 이벤트 https://youtu.be/aNkwURG6Cvo
+- [대기] 마감미확인 오산시 유튜브 베스트 콘텐츠 어워드 https://youtube.com/post/UgkxqR6QFxBsI4daeS7BVjT4_AQWhON5X0eH
+- [대기] 마감미확인 대전광역시 대전TV 구독 이벤트 (짠돌이) https://m.cafe.naver.com/ca-fe/web/cafes/14028420/articles/3227264?menuid=1763&boardtype=L
+- [대기] 마감미확인 대이동굴지대 삼척 동굴여행 쇼츠 어워즈 투표 이벤트 (짠돌이) https://m.cafe.naver.com/ca-fe/web/cafes/14028420/articles/3227204?menuid=1763&boardtype=L
