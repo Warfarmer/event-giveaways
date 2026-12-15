@@ -1558,7 +1558,7 @@
       ],
       "status": "사용자필요",
       "assignee": "Muse",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -1584,7 +1584,7 @@
       ],
       "status": "사용자필요",
       "assignee": "Muse",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -1597,7 +1597,7 @@
       ],
       "status": "사용자필요",
       "assignee": "Muse",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -1610,7 +1610,7 @@
       ],
       "status": "사용자필요",
       "assignee": "Muse",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -1623,7 +1623,7 @@
       ],
       "status": "사용자필요",
       "assignee": "Muse",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -1636,7 +1636,7 @@
       ],
       "status": "사용자필요",
       "assignee": "Muse",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -1649,7 +1649,7 @@
       ],
       "status": "사용자필요",
       "assignee": "Muse",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -1662,7 +1662,7 @@
       ],
       "status": "사용자필요",
       "assignee": "",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -1675,7 +1675,7 @@
       ],
       "status": "사용자필요",
       "assignee": "",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -1688,7 +1688,7 @@
       ],
       "status": "사용자필요",
       "assignee": "",
-      "result": "원본 미발견",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
       "announce_link": ""
     },
     {
@@ -2379,6 +2379,63 @@
       "assignee": "",
       "result": "사용자 목록 추가, 원본 대조 필요",
       "announce_link": ""
+    },
+    {
+      "title": "LG전자 댓글 이벤트 (카페 31891-127)",
+      "link": "https://www.youtube.com/watch?v=R6p9WTUDVoY",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 저녁 루틴 응모 완료: 구독+좋아요+댓글 https://www.youtube.com/watch?v=R6p9WTUDVoY&lc=UgyzscryussCtojW2Xx4AaABAg 네이버페이 1만원권 5명 발표 12/18 고정댓글·대댓글. 별도 퀴즈 구글폼(배민 3만원 1명 등)은 휴대전화번호 필요해 미제출 https://forms.gle/vEcvmr8twZ6AVLWL8",
+      "announce_link": "https://www.youtube.com/watch?v=R6p9WTUDVoY"
+    },
+    {
+      "title": "경기도 최애 가사 댓글 이벤트 (카페 31891-130)",
+      "link": "https://www.youtube.com/watch?v=p8-DmsTDCEI",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 저녁 루틴 응모 완료: 구독+좋아요+댓글 https://www.youtube.com/watch?v=p8-DmsTDCEI&lc=Ugw6zZbpK4Z2l2iQDI54AaABAg 투썸 바닐라빈 라떼 50명 발표 12/17",
+      "announce_link": "https://www.youtube.com/watch?v=p8-DmsTDCEI"
+    },
+    {
+      "title": "전라남도교육청 전남광주교육2TV (카페 31891-128)",
+      "link": "https://www.youtube.com/post/UgkxdBYIm_5vT9g-tc2na8oBG7dMlvWIyCs1",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "2026-12-15 저녁 루틴: 치킨 기프티콘 30명 발표 12/21 커뮤니티. 네이버폼 https://form.naver.com/response/5N7fcyHhSeL 접수 중(12/16 23:30까지)이나 이름·휴대폰 자동완성 없어 미제출, 댓글도 미게시. 개인정보 입력 가능하면 댓글+폼 제출 필요",
+      "announce_link": "https://www.youtube.com/post/UgkxdBYIm_5vT9g-tc2na8oBG7dMlvWIyCs1"
+    },
+    {
+      "title": "대전시교육청 공차 이벤트 (카페 31891-133)",
+      "link": "https://www.youtube.com/post/Ugkx73aa0k2-BNhM4UloTZVmUqstqGrIc7HK",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "2026-12-15 저녁 루틴: 공차 블랙 밀크티+펄 L 20명 발표 12/17. 구독 인증+댓글 캡처 2장을 네이버폼 https://naver.me/G3vjKVe3 에 첨부해야 해 미게시·미제출. 12/14 완료한 대전광역시교육청 게시물 건과 별개로 보임",
+      "announce_link": "https://www.youtube.com/post/Ugkx73aa0k2-BNhM4UloTZVmUqstqGrIc7HK"
     }
   ],
   "updated_at": "2026-12-15T09:19:00+09:00"
