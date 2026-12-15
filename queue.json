@@ -1426,8 +1426,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": "",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "2026-12-15 검색 추가, 원본 대조 필요",
       "announce_link": ""
     },
@@ -1439,8 +1439,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": "",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "2026-12-15 검색 추가, 원본 대조 필요",
       "announce_link": ""
     },
@@ -1452,8 +1452,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": "",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "2026-12-15 검색 추가, 원본 대조 필요",
       "announce_link": ""
     },
@@ -1465,8 +1465,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": "",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "2026-12-15 검색 추가, 원본 대조 필요",
       "announce_link": ""
     },
@@ -1608,9 +1608,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
+      "status": "사용자필요",
       "assignee": "Muse",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "원본 미발견",
       "announce_link": ""
     },
     {
@@ -1621,9 +1621,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
+      "status": "사용자필요",
       "assignee": "Muse",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "원본 미발견",
       "announce_link": ""
     },
     {
@@ -1634,9 +1634,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
+      "status": "사용자필요",
       "assignee": "Muse",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "원본 미발견",
       "announce_link": ""
     },
     {
@@ -1647,9 +1647,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
+      "status": "사용자필요",
       "assignee": "Muse",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "원본 미발견",
       "announce_link": ""
     },
     {
@@ -1660,9 +1660,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "원본 미발견",
       "announce_link": ""
     },
     {
@@ -1673,9 +1673,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "원본 미발견",
       "announce_link": ""
     },
     {
@@ -1686,9 +1686,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "원본 미발견",
       "announce_link": ""
     }
   ],
