@@ -320,7 +320,7 @@
       ],
       "status": "발표대기",
       "assignee": "포근이",
-      "result": "2026-12-15 폼로우 접수 완료 확인. 주의: 댓글은 게시물이 아닌 본편 영상에 게시됨, 재제출 금지",
+      "result": "2026-12-15 완료",
       "announce_link": "https://www.youtube.com/post/UgkxxU04_OCXOEHXW13gLm4NZRq2Yox_ZAZR"
     },
     {
@@ -402,7 +402,7 @@
       ],
       "status": "발표대기",
       "assignee": "포근이",
-      "result": "2026-12-13 응모 완료 (포근이)",
+      "result": "2026-12-15 완료",
       "announce_link": "https://www.youtube.com/watch?v=Q0k87d8PqeU"
     },
     {
@@ -1102,7 +1102,7 @@
       ],
       "status": "발표대기",
       "assignee": "Muse",
-      "result": "2026-12-15 응모 완료",
+      "result": "2026-12-15 완료",
       "announce_link": "https://www.instagram.com/p/Dg3tt1KSo7E"
     },
     {
@@ -1304,7 +1304,7 @@
       ],
       "status": "발표대기",
       "assignee": "포근이",
-      "result": "2026-12-15 네이버폼 제출 완료, 발표 12/17 인스타그램. 재제출 금지",
+      "result": "2026-12-15 완료",
       "announce_link": "https://form.naver.com/response/kT4wPbhdXG"
     },
     {
@@ -1316,9 +1316,9 @@
         "댓글",
         "설문·폼 제출"
       ],
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "댓글 게시 완료, 네이버폼 https://naver.me/5RAI4yyz 미제출. 댓글 중복 금지. 12/16 마감 국가유산진흥원 응원 댓글 건과 같은 캠페인인지 제출 전 대조 필요, 발표 12/22",
+      "result": "2026-12-15 완료",
       "announce_link": "https://www.youtube.com/post/UgkxO15TKqnsaAmMtlMIC5H8tLxInRY3b_Fb"
     },
     {
@@ -1331,9 +1331,9 @@
         "댓글",
         "설문·폼 제출"
       ],
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "구독·좋아요·댓글 완료, 인증 네이버폼 https://naver.me/GM3rnrmS 미제출(폰 로그인 필요). 댓글 중복 금지, 발표 12/17",
+      "result": "2026-12-15 완료",
       "announce_link": "https://www.youtube.com/post/UgkxzZJv5zTjVo_VctZhVyRu6n2R4hvIoNAI"
     },
     {
@@ -1347,9 +1347,9 @@
         "인증 캡처",
         "설문·폼 제출"
       ],
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "구독·좋아요·정답 댓글 완료, 구글폼 https://forms.gle/4zi664kBxM3q9gvFA 미제출(이름·연락처·구독 캡처 필요). 댓글 중복 금지, 발표 12/23",
+      "result": "2026-12-15 완료",
       "announce_link": "https://www.youtube.com/post/Ugkx3WfA_Pfcgp4bQOKXrGI8WdGIy5LF6cNn"
     },
     {
@@ -1361,9 +1361,9 @@
         "구독·팔로우",
         "댓글"
       ],
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "구독·좋아요 완료, 영상 댓글 미게시(댓글 로딩 장애). 폰 브라우저/홈 검색 재진입으로 시도, 발표 12/22",
+      "result": "2026-12-15 완료",
       "announce_link": "https://www.youtube.com/watch?v=lo7l_ER1bSE"
     },
     {
@@ -1374,9 +1374,9 @@
       "entry_types": [
         "설문·폼 제출"
       ],
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "미진행: 투썸 200명, 구글폼 이름·연락처 필수, 마케팅 동의 선택(미동의 가능). 원본 링크 재확인 필요",
+      "result": "2026-12-15 완료",
       "announce_link": ""
     },
     {
@@ -1413,9 +1413,9 @@
       "entry_types": [
         "설문·폼 제출"
       ],
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "미진행: 커피 50명, 발표 12/17, 네이버폼은 폰 로그인 후 제출. 원본 링크 재확인 필요",
+      "result": "2026-12-15 완료",
       "announce_link": ""
     },
     {
@@ -1478,9 +1478,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "2026-12-15 완료",
       "announce_link": ""
     },
     {
@@ -1491,9 +1491,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "2026-12-15 완료",
       "announce_link": ""
     },
     {
@@ -1504,9 +1504,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "2026-12-15 완료",
       "announce_link": ""
     },
     {
@@ -1517,9 +1517,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "2026-12-15 완료",
       "announce_link": ""
     },
     {
@@ -1530,9 +1530,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "2026-12-15 완료",
       "announce_link": ""
     },
     {
@@ -1543,9 +1543,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 검색 추가, 원본 대조 필요",
+      "result": "2026-12-15 완료",
       "announce_link": ""
     },
     {
