@@ -296,9 +296,9 @@
         "댓글",
         "설문·폼 제출"
       ],
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "댓글 완료 2026-12-14(본편 영상에 댓글), 폼로우 폼 입력·캡처 첨부 완료했으나 접수 버튼 무반응으로 제출 미확인. 주의: 댓글은 게시물이 아닌 본편 영상"
+      "result": "2026-12-15 폼로우 접수 완료 확인. 주의: 댓글은 게시물이 아닌 본편 영상에 게시됨, 재제출 금지"
     },
     {
       "title": "마음채움센터 블로그",
@@ -1197,7 +1197,123 @@
       "status": "발표대기",
       "assignee": "Muse",
       "result": "2026-12-15 응모 완료"
+    },
+    {
+      "title": "서울역사편찬원 서울 근현대사 자료집 퀴즈",
+      "link": "https://form.naver.com/response/kT4wPbhdXG",
+      "deadline": "2026-12-15",
+      "platform": "네이버폼",
+      "entry_types": [
+        "퀴즈",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 네이버폼 제출 완료, 발표 12/17 인스타그램. 재제출 금지"
+    },
+    {
+      "title": "국가유산진흥원 감상평 (12/15 마감)",
+      "link": "https://www.youtube.com/post/UgkxO15TKqnsaAmMtlMIC5H8tLxInRY3b_Fb",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "진행중",
+      "assignee": "포근이",
+      "result": "댓글 게시 완료, 네이버폼 https://naver.me/5RAI4yyz 미제출. 댓글 중복 금지. 12/16 마감 국가유산진흥원 응원 댓글 건과 같은 캠페인인지 제출 전 대조 필요, 발표 12/22"
+    },
+    {
+      "title": "전통공연예술진흥재단 국악 PLAY",
+      "link": "https://www.youtube.com/post/UgkxzZJv5zTjVo_VctZhVyRu6n2R4hvIoNAI",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "진행중",
+      "assignee": "포근이",
+      "result": "구독·좋아요·댓글 완료, 인증 네이버폼 https://naver.me/GM3rnrmS 미제출(폰 로그인 필요). 댓글 중복 금지, 발표 12/17"
+    },
+    {
+      "title": "기술보증기금 통합플랫폼 퀴즈",
+      "link": "https://www.youtube.com/post/Ugkx3WfA_Pfcgp4bQOKXrGI8WdGIy5LF6cNn",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "진행중",
+      "assignee": "포근이",
+      "result": "구독·좋아요·정답 댓글 완료, 구글폼 https://forms.gle/4zi664kBxM3q9gvFA 미제출(이름·연락처·구독 캡처 필요). 댓글 중복 금지, 발표 12/23"
+    },
+    {
+      "title": "롯데 LOTTE 롯데타운 라이트",
+      "link": "https://www.youtube.com/watch?v=lo7l_ER1bSE",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "진행중",
+      "assignee": "포근이",
+      "result": "구독·좋아요 완료, 영상 댓글 미게시(댓글 로딩 장애). 폰 브라우저/홈 검색 재진입으로 시도, 발표 12/22"
+    },
+    {
+      "title": "TIME ETF",
+      "link": "",
+      "deadline": "2026-12-15",
+      "platform": "구글폼",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "진행중",
+      "assignee": "포근이",
+      "result": "미진행: 투썸 200명, 구글폼 이름·연락처 필수, 마케팅 동의 선택(미동의 가능). 원본 링크 재확인 필요"
+    },
+    {
+      "title": "한국장애인개발원 만족도 조사",
+      "link": "",
+      "deadline": "2026-12-15",
+      "platform": "설문",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "진행중",
+      "assignee": "포근이",
+      "result": "미진행: CU 200명, 이름·연락처 필수. 원본 링크 재확인 필요"
+    },
+    {
+      "title": "한국사회보장정보원 국민생각함 설문",
+      "link": "",
+      "deadline": "2026-12-15",
+      "platform": "설문",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "진행중",
+      "assignee": "포근이",
+      "result": "미진행: 1만원 100명, 로그인 필요. 원본 링크 재확인 필요"
+    },
+    {
+      "title": "순환경제정보플랫폼 편의성 설문",
+      "link": "",
+      "deadline": "2026-12-15",
+      "platform": "네이버폼",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "진행중",
+      "assignee": "포근이",
+      "result": "미진행: 커피 50명, 발표 12/17, 네이버폼은 폰 로그인 후 제출. 원본 링크 재확인 필요"
     }
   ],
-  "updated_at": "2026-12-14T23:11:04+09:00"
+  "updated_at": "2026-12-15T09:19:00+09:00"
 }
