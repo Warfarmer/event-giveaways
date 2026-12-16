@@ -758,9 +758,9 @@
       "entry_types": [
         "설문·폼 제출"
       ],
-      "status": "대기",
-      "assignee": "",
-      "result": "블로그 이벤트 25개(2026-12-14)에서 추가, 원본 대조 필요",
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-16 응모 완료",
       "announce_link": "https://blog.naver.com/gjbukgu/224503743645"
     },
     {
@@ -799,9 +799,9 @@
       "entry_types": [
         "퀴즈"
       ],
-      "status": "대기",
-      "assignee": "",
-      "result": "블로그 이벤트 25개(2026-12-14)에서 추가, 원본 대조 필요",
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-16 응모 완료",
       "announce_link": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html"
     },
     {
@@ -851,8 +851,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": "",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "원본 대조 실패, 집계상 2026-11-30 마감으로 종료 가능성 큼, 대기 유지",
       "announce_link": "https://youtu.be/oegA1365om4"
     },
@@ -864,8 +864,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": "",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "원본 게시글 잘려 세부 조건 미확인, 집계 분류 인증샷, 대기 유지",
       "announce_link": "https://youtube.com/post/UgkxYXoawdwJTS-TPPwPfIiezoi-yIbVaa7B"
     },
@@ -891,8 +891,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": "",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "원본 대조 실패(조회 제한), 마감·조건 미확인, 대기 유지",
       "announce_link": "https://youtu.be/aNkwURG6Cvo"
     },
@@ -941,8 +941,8 @@
       "deadline": null,
       "platform": "유튜브",
       "entry_types": [],
-      "status": "대기",
-      "assignee": null,
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "원본 대조 필요(짠돌이 2026-12-14)",
       "announce_link": "https://m.cafe.naver.com/ca-fe/web/cafes/14028420/articles/3227204?menuid=1763&boardtype=L"
     },
@@ -955,9 +955,9 @@
         "구독·팔로우",
         "댓글"
       ],
-      "status": "대기",
-      "assignee": null,
-      "result": "원본 대조 필요(월급쟁이 카페 2026-12-14)",
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-16 응모 완료",
       "announce_link": "https://cafe.naver.com/onepieceholicplus/6261960"
     },
     {
@@ -1126,9 +1126,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": null,
-      "result": "원본 대조 필요(갓생 카페 2026-12-14)",
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-16 응모 완료",
       "announce_link": "https://www.instagram.com/p/Dgvc3O1zWK0"
     },
     {
