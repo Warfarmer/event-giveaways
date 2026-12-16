@@ -9,7 +9,8 @@
       "priority_score": 1,
       "priority_label": "1순위(모음)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[부산동구청] 2027 동구 북항, 새해를 열다 새해 소원 공유 이벤트",
@@ -224,7 +225,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "이벤트 응모 안내",
@@ -235,7 +237,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[KBS Joy] 끼리끼리 시즌2 런칭 인증 이벤트",
@@ -246,7 +249,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[대한체육회 스포츠클럽부] 스포츠클럽 유튜브 깜짝 이벤트",
