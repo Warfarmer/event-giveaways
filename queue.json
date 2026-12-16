@@ -736,7 +736,7 @@
       "announce_link": "https://blog.naver.com/dbins_promy/224499363579"
     },
     {
-      "assignee": "Muse",
+      "assignee": "포근이",
       "deadline": "2026-12-22",
       "entry_types": [
         "구독·팔로우",
@@ -746,7 +746,7 @@
       "link": "https://www.youtube.com/post/Ugkxgk2KlPswpGVoExgPykx4pJw1DwNbP9H6",
       "platform": "유튜브",
       "result": "응모 완료 2026-12-14 (댓글+구독캡처+폼 제출)",
-      "status": "진행중",
+      "status": "발표대기",
       "title": "전남광주통합특별시 10만 구독자",
       "announce_link": "https://www.youtube.com/post/Ugkxgk2KlPswpGVoExgPykx4pJw1DwNbP9H6"
     },
@@ -758,8 +758,8 @@
       "entry_types": [
         "설문·폼 제출"
       ],
-      "status": "진행중",
-      "assignee": "Muse",
+      "status": "대기",
+      "assignee": "",
       "result": "블로그 이벤트 25개(2026-12-14)에서 추가, 원본 대조 필요",
       "announce_link": "https://blog.naver.com/gjbukgu/224503743645"
     },
@@ -799,8 +799,8 @@
       "entry_types": [
         "퀴즈"
       ],
-      "status": "진행중",
-      "assignee": "Muse",
+      "status": "대기",
+      "assignee": "",
       "result": "블로그 이벤트 25개(2026-12-14)에서 추가, 원본 대조 필요",
       "announce_link": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html"
     },
@@ -955,8 +955,8 @@
         "구독·팔로우",
         "댓글"
       ],
-      "status": "진행중",
-      "assignee": "Muse",
+      "status": "대기",
+      "assignee": null,
       "result": "원본 대조 필요(월급쟁이 카페 2026-12-14)",
       "announce_link": "https://cafe.naver.com/onepieceholicplus/6261960"
     },
@@ -1126,8 +1126,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
-      "assignee": "Muse",
+      "status": "대기",
+      "assignee": null,
       "result": "원본 대조 필요(갓생 카페 2026-12-14)",
       "announce_link": "https://www.instagram.com/p/Dgvc3O1zWK0"
     },
@@ -1699,9 +1699,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1712,9 +1712,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1725,9 +1725,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1738,9 +1738,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1751,9 +1751,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1764,9 +1764,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1777,9 +1777,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1790,9 +1790,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "팔로우만 완료, 인증폼 미완 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -1803,9 +1803,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1816,9 +1816,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1829,9 +1829,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1842,9 +1842,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1855,9 +1855,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1868,9 +1868,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1894,9 +1894,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1907,9 +1907,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1920,9 +1920,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1933,9 +1933,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "SNS 설문 제출 미확인 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -1946,9 +1946,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "댓글 완료, 캡처 인증폼 제출 미확인 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -1972,9 +1972,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "정답 X,X,X,O,X,X 확인, 블로그 댓글/폼 미완 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -1985,9 +1985,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -1998,9 +1998,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2011,9 +2011,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2024,9 +2024,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2037,9 +2037,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2050,9 +2050,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2063,9 +2063,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2076,9 +2076,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "댓글 완료, 투표폼 제출 미확인 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -2089,9 +2089,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2102,9 +2102,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2115,9 +2115,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2128,9 +2128,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2154,9 +2154,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2167,9 +2167,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2180,9 +2180,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2193,9 +2193,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2206,22 +2206,22 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
       "title": "전주시",
       "link": "",
-      "deadline": "2026-12-16",
+      "deadline": "2026-12-20",
       "platform": "인스타그램",
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "블로그 이웃추가·공감·댓글·폼 남음, 실제 마감 12/20 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -2232,9 +2232,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "댓글 완료, 캡처 인증폼 제출 미확인 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -2245,9 +2245,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "팔로우만 완료, 좋아요·댓글 미완 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -2258,9 +2258,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "댓글 완료, 폼 제출 미확인 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -2271,9 +2271,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "사용자필요",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "댓글 완료, 폼·친구태그·리그램 미완 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
     {
@@ -2297,9 +2297,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2310,9 +2310,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2323,9 +2323,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2336,9 +2336,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "종료",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 확인: 진행 중인 이벤트 게시물 없음, 유효 응모 아님",
       "announce_link": ""
     },
     {
@@ -2349,9 +2349,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2362,9 +2362,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "발표대기",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
       "announce_link": ""
     },
     {
@@ -2375,9 +2375,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
+      "status": "종료",
       "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "result": "2026-12-15 확인: 진행 중인 이벤트 게시물 없음, 유효 응모 아님",
       "announce_link": ""
     },
     {
@@ -2417,8 +2417,8 @@
         "댓글",
         "설문·폼 제출"
       ],
-      "status": "진행중",
-      "assignee": "Muse",
+      "status": "사용자필요",
+      "assignee": "포근이",
       "result": "2026-12-15 저녁 루틴: 치킨 기프티콘 30명 발표 12/21 커뮤니티. 네이버폼 https://form.naver.com/response/5N7fcyHhSeL 접수 중(12/16 23:30까지)이나 이름·휴대폰 자동완성 없어 미제출, 댓글도 미게시. 개인정보 입력 가능하면 댓글+폼 제출 필요",
       "announce_link": "https://www.youtube.com/post/UgkxdBYIm_5vT9g-tc2na8oBG7dMlvWIyCs1"
     },
