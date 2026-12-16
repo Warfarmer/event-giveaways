@@ -1748,6 +1748,1982 @@
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
       "status": "작업 대기"
+    },
+    {
+      "title": "미추홀구 미추홀릭TV",
+      "link": "https://www.youtube.com/watch?v=d9WkswKr_Jo",
+      "deadline": "2026-12-13",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=d9WkswKr_Jo"
+    },
+    {
+      "title": "SK telecom",
+      "link": "https://www.youtube.com/watch?v=heFLRBFY4F0",
+      "deadline": "2026-12-13",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=heFLRBFY4F0"
+    },
+    {
+      "title": "질병관리청 아프지마TV 게시물",
+      "link": "https://www.youtube.com/post/UgkxsjjpmNoyX4ErV2csGDhq2fYFteVpbHlv",
+      "deadline": "2026-12-14",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14: 구독+지정영상 응원댓글, 폼 없음, 발표 12/21 커뮤니티, 당첨 시 댓글 답글 회신 필수",
+      "announce_link": "https://www.youtube.com/post/UgkxsjjpmNoyX4ErV2csGDhq2fYFteVpbHlv"
+    },
+    {
+      "title": "하나손해보험 블로그",
+      "link": "https://blog.naver.com/hanainsurance/224508204376",
+      "deadline": "2026-12-14",
+      "platform": "블로그",
+      "entry_types": [
+        "댓글",
+        "퀴즈"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14: 정답O 댓글+공감·이웃 인증 댓글 2개, 발표 12/15 개별 답글",
+      "announce_link": "https://blog.naver.com/hanainsurance/224508204376"
+    },
+    {
+      "title": "신한라이프 한줄 감상평",
+      "link": "https://www.youtube.com/watch?v=wE-ckZoBX9s",
+      "deadline": "2026-12-14",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14: 구독·좋아요·정답 O 댓글, 폼 없음, 발표 12/21 커뮤니티. 주의: 클라우드 댓글 로딩 차단 시 홈 검색 경유 재진입으로 해결",
+      "announce_link": "https://www.youtube.com/watch?v=wE-ckZoBX9s"
+    },
+    {
+      "title": "부산시 슬기로운 부산생활",
+      "link": "https://www.youtube.com/watch?v=7ht1cmFIMTA",
+      "deadline": "2026-12-14",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14: 구독·좋아요·빈칸 댓글, 폼 없음, 발표 12/17, 구독정보 공개 필요",
+      "announce_link": "https://www.youtube.com/watch?v=7ht1cmFIMTA"
+    },
+    {
+      "title": "마인두 TV 안산시정신건강복지센터",
+      "link": "https://www.youtube.com/watch?v=2OylcZ5IQAA",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=2OylcZ5IQAA"
+    },
+    {
+      "title": "국회방송",
+      "link": "https://www.youtube.com/post/UgkxJEshYp_Z73zHik1nEPH_dnCgAtqctFny",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/post/UgkxJEshYp_Z73zHik1nEPH_dnCgAtqctFny"
+    },
+    {
+      "title": "교육부",
+      "link": "https://www.youtube.com/watch?v=qWUjnLr6Vok",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=qWUjnLr6Vok"
+    },
+    {
+      "title": "EBSCulture EBS 교양",
+      "link": "https://www.youtube.com/watch?v=7Ig-pAyRlwA",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=7Ig-pAyRlwA"
+    },
+    {
+      "title": "국립민속박물관 쇼츠2",
+      "link": "https://www.youtube.com/shorts/JSBQJ_cqXq0",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/shorts/JSBQJ_cqXq0"
+    },
+    {
+      "title": "용산구청",
+      "link": "https://www.youtube.com/watch?v=q8b0H1UEllg",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=q8b0H1UEllg"
+    },
+    {
+      "title": "사랑동물원",
+      "link": "https://www.youtube.com/shorts/ZDfySV5mxH4",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/shorts/ZDfySV5mxH4"
+    },
+    {
+      "title": "미래에셋 스마트머니",
+      "link": "https://www.youtube.com/watch?v=Z8NAslq4BGw",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14: 구독·좋아요·댓글+네이버 폼 제출. 주의: 네이버 폼 로그인 필요, 저장 로그인 거부 시 사용자 직접 로그인 후 진행",
+      "announce_link": "https://www.youtube.com/watch?v=Z8NAslq4BGw"
+    },
+    {
+      "title": "Visit Jeonju",
+      "link": "https://www.youtube.com/watch?v=senOz2GqRFg",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14: 구독·좋아요·댓글+구글 폼(구독/댓글 인증샷 첨부) 제출 확인",
+      "announce_link": "https://www.youtube.com/watch?v=senOz2GqRFg"
+    },
+    {
+      "title": "인구보건복지협회 게시물",
+      "link": "https://www.youtube.com/post/UgkxxU04_OCXOEHXW13gLm4NZRq2Yox_ZAZR",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 완료",
+      "announce_link": "https://www.youtube.com/post/UgkxxU04_OCXOEHXW13gLm4NZRq2Yox_ZAZR"
+    },
+    {
+      "title": "마음채움센터 블로그",
+      "link": "https://blog.naver.com/klaccstory/224508940698",
+      "deadline": "2026-12-15",
+      "platform": "블로그",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14: 이웃추가+좋아요+이모지 댓글",
+      "announce_link": "https://blog.naver.com/klaccstory/224508940698"
+    },
+    {
+      "assignee": "똑똑이",
+      "deadline": "2026-12-16",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "link": "https://www.youtube.com/watch?v=luI7FE7NPhM",
+      "platform": "유튜브",
+      "result": "완료 2026-12-16 폼 제출 확인",
+      "status": "발표대기",
+      "title": "KICT 구독자가 뽑은 올해의 영상",
+      "announce_link": "https://www.youtube.com/watch?v=luI7FE7NPhM"
+    },
+    {
+      "assignee": "포근이",
+      "deadline": "2026-12-16",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처"
+      ],
+      "link": "https://www.youtube.com/post/UgkxVlcjduM52a466wmAB7LvWlLdJj9PWqYV",
+      "platform": "유튜브",
+      "result": "응모 완료 2026-12-14 (댓글+구독캡처+폼 제출)",
+      "status": "발표대기",
+      "title": "노원 NOW 나는 이렇게 될 거양!",
+      "announce_link": "https://www.youtube.com/post/UgkxVlcjduM52a466wmAB7LvWlLdJj9PWqYV"
+    },
+    {
+      "title": "외교부",
+      "link": "https://www.youtube.com/watch?v=ly7ZUaI1Vjw",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=ly7ZUaI1Vjw"
+    },
+    {
+      "title": "청양군",
+      "link": "https://www.youtube.com/post/UgkxUCh_GQ_4hutdg_OZBtL55KA77O1Opxjn",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/post/UgkxUCh_GQ_4hutdg_OZBtL55KA77O1Opxjn"
+    },
+    {
+      "title": "국가유산진흥원",
+      "link": "https://www.youtube.com/watch?v=Q0k87d8PqeU",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 완료",
+      "announce_link": "https://www.youtube.com/watch?v=Q0k87d8PqeU"
+    },
+    {
+      "title": "NH농협상호금융",
+      "link": "https://www.youtube.com/watch?v=M6s9-oB1Tqo",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=M6s9-oB1Tqo"
+    },
+    {
+      "title": "이야기TV",
+      "link": "https://www.youtube.com/watch?v=Lz22HWYfC8g",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=Lz22HWYfC8g"
+    },
+    {
+      "title": "한국해양진흥공사",
+      "link": "https://www.youtube.com/watch?v=0jBK42uGF-w",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=0jBK42uGF-w"
+    },
+    {
+      "title": "G마켓 옥션 판매자 교육센터",
+      "link": "https://www.youtube.com/watch?v=2P0tLcTOVm0",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14 (원본 마감 12/16 확인)",
+      "announce_link": "https://www.youtube.com/watch?v=2P0tLcTOVm0"
+    },
+    {
+      "title": "삼성전기",
+      "link": "https://www.youtube.com/watch?v=EPFvhj1zeW0",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14 (원본 마감 12/16 확인)",
+      "announce_link": "https://www.youtube.com/watch?v=EPFvhj1zeW0"
+    },
+    {
+      "title": "한국만화영상진흥원 TV",
+      "link": "https://www.youtube.com/watch?v=77zPyqm7jgY",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14 (원본 마감 12/16 확인)",
+      "announce_link": "https://www.youtube.com/watch?v=77zPyqm7jgY"
+    },
+    {
+      "title": "대전광역시교육청 게시물",
+      "link": "https://www.youtube.com/post/Ugkx73aa0k2-BNhM4UloTZVmUqstqGrIc7HK",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14: 구독+댓글+네이버폼 제출(폰)",
+      "announce_link": "https://www.youtube.com/post/Ugkx73aa0k2-BNhM4UloTZVmUqstqGrIc7HK"
+    },
+    {
+      "title": "사립학교교직원연금공단 블로그",
+      "link": "https://blog.naver.com/tp_hongbo/224510922103",
+      "deadline": "2026-12-16",
+      "platform": "블로그",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "응모 완료 2026-12-14: 구글폼 설문 제출 확인, 발표 12/22",
+      "announce_link": "https://blog.naver.com/tp_hongbo/224510922103"
+    },
+    {
+      "title": "서울시 블로그",
+      "link": "https://blog.naver.com/haechiseoul/224511485964",
+      "deadline": "2026-12-16",
+      "platform": "블로그",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "응모 완료 2026-12-14: 이웃추가+댓글+네이버폼(해치10) 제출, 발표 12/22. 주의: 폼 닉네임 꿀돼지, 댓글 표시 ljkbnm0024",
+      "announce_link": "https://www.youtube.com/watch?v=24VBjIZeWeY"
+    },
+    {
+      "title": "강원랜드_official",
+      "link": "https://www.youtube.com/watch?v=Vt8UsfA1r7c",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "응모 완료 2026-12-14 댓글",
+      "announce_link": "https://www.youtube.com/watch?v=Vt8UsfA1r7c"
+    },
+    {
+      "title": "스쿨잼 블로그",
+      "link": "https://blog.naver.com/naverschool/224504211926",
+      "deadline": "2026-12-17",
+      "platform": "블로그",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "폼에 AI 답변 금지 명시, 본인 직접 제출 필요",
+      "announce_link": "https://blog.naver.com/naverschool/224504211926"
+    },
+    {
+      "title": "구리시 GURI CITY",
+      "link": "https://www.youtube.com/watch?v=lcPQ0LScrME",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "응모 완료 2026-12-14 댓글+네이버폼 제출",
+      "announce_link": "https://www.youtube.com/watch?v=lcPQ0LScrME"
+    },
+    {
+      "title": "생보사 생명을 보듬는 사람들",
+      "link": "https://www.youtube.com/watch?v=z_JRmDHoP3s",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "응모 완료 2026-12-14 댓글 발표 12/22",
+      "announce_link": "https://www.youtube.com/watch?v=z_JRmDHoP3s"
+    },
+    {
+      "title": "용산구청 쇼츠",
+      "link": "https://www.youtube.com/shorts/WlK8Xf-uYMw",
+      "deadline": "2026-12-18",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/shorts/WlK8Xf-uYMw"
+    },
+    {
+      "title": "신용보증기금",
+      "link": "https://www.youtube.com/watch?v=Oyv04FXSzgY",
+      "deadline": "2026-12-18",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-14 응모 완료",
+      "announce_link": "https://www.youtube.com/watch?v=Oyv04FXSzgY"
+    },
+    {
+      "title": "GAP 정보 알리미 블로그",
+      "link": "https://blog.naver.com/allaboutgap/224509948301",
+      "deadline": "2026-12-18",
+      "platform": "블로그",
+      "entry_types": [
+        "퀴즈"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-14 응모 완료",
+      "announce_link": "https://blog.naver.com/allaboutgap/224509948301"
+    },
+    {
+      "title": "대한민국 대법원",
+      "link": "https://www.youtube.com/watch?v=JVXEDqgwys8",
+      "deadline": "2026-12-18",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-14 응모 완료",
+      "announce_link": "https://www.youtube.com/watch?v=JVXEDqgwys8"
+    },
+    {
+      "title": "서울우리소리박물관 게시물",
+      "link": "https://www.youtube.com/post/Ugkx6BlcElfxrWdH6_nELfu6crOzyrU_a4CF",
+      "deadline": "2026-12-18",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-14 응모 완료",
+      "announce_link": "https://www.youtube.com/post/Ugkx6BlcElfxrWdH6_nELfu6crOzyrU_a4CF"
+    },
+    {
+      "title": "국가평생교육진흥원 NILE",
+      "link": "https://www.youtube.com/watch?v=2rusl6e6l3U",
+      "deadline": "2026-12-20",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/watch?v=2rusl6e6l3U"
+    },
+    {
+      "title": "하츠",
+      "link": "https://www.youtube.com/shorts/QLeHhbxQnGs",
+      "deadline": "2026-12-20",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-13 응모 완료 (포근이)",
+      "announce_link": "https://www.youtube.com/shorts/QLeHhbxQnGs"
+    },
+    {
+      "title": "DB손해보험 블로그(중복확인)",
+      "link": "https://blog.naver.com/dbins_promy/224499363579",
+      "deadline": "2026-12-20",
+      "platform": "블로그",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://blog.naver.com/dbins_promy/224499363579"
+    },
+    {
+      "assignee": "포근이",
+      "deadline": "2026-12-22",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처"
+      ],
+      "link": "https://www.youtube.com/post/Ugkxgk2KlPswpGVoExgPykx4pJw1DwNbP9H6",
+      "platform": "유튜브",
+      "result": "응모 완료 2026-12-14 (댓글+구독캡처+폼 제출)",
+      "status": "발표대기",
+      "title": "전남광주통합특별시 10만 구독자",
+      "announce_link": "https://www.youtube.com/post/Ugkxgk2KlPswpGVoExgPykx4pJw1DwNbP9H6"
+    },
+    {
+      "assignee": "포근이",
+      "deadline": "2026-12-27",
+      "entry_types": [
+        "설문·폼 제출",
+        "인증 캡처"
+      ],
+      "link": "https://form.naver.com/response/K6960Y1Igj4",
+      "platform": "카카오톡",
+      "result": "응모 완료 2026-12-14: 카톡 채널 추가 캡처+설문 제출, 발표 12/31",
+      "status": "발표대기",
+      "title": "충남청년농부 만족도 조사",
+      "announce_link": "https://form.naver.com/response/K6960Y1Igj4"
+    },
+    {
+      "title": "오피스디포 KBO스토어 소문내기",
+      "link": "https://blog.naver.com/officedepot_blog/224499389788",
+      "deadline": "2026-12-20",
+      "platform": "블로그",
+      "entry_types": [
+        "소문내기·공유",
+        "설문·폼 제출",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "응모 완료 2026-12-14: 네이버 블로그 전체공개 공유+폼 제출+참여완료 댓글. 공유는 네이버 위주(사용자 선호)",
+      "announce_link": "https://blog.naver.com/officedepot_blog/224499389788"
+    },
+    {
+      "title": "청주시 유튜브 댓글 이벤트 (월급쟁이)",
+      "link": "https://cafe.naver.com/onepieceholicplus/6258943",
+      "deadline": "2026-12-20",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://cafe.naver.com/onepieceholicplus/6258943"
+    },
+    {
+      "title": "돌문화공원 유튜브 구독 이벤트 (월급쟁이)",
+      "link": "https://cafe.naver.com/onepieceholicplus/6258028",
+      "deadline": "2026-12-20",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://cafe.naver.com/onepieceholicplus/6258028"
+    },
+    {
+      "title": "클레이아크김해미술관 송년행사 이름 맞히기 (갓생)",
+      "link": "https://www.instagram.com/p/DgtWUmSGqZT",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-14 응모 완료",
+      "announce_link": "https://www.instagram.com/p/DgtWUmSGqZT"
+    },
+    {
+      "title": "멜론 마이레코드 연말 선물 (갓생)",
+      "link": "https://www.instagram.com/melon_music/",
+      "deadline": "2026-12-17",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "멜론 앱 카드 공유 필요",
+      "announce_link": "https://www.instagram.com/melon_music/"
+    },
+    {
+      "title": "골목골목 초성퀴즈 (갓생)",
+      "link": "https://www.instagram.com/p/DgwejCVAJVB",
+      "deadline": "2026-12-17",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-14 응모 완료",
+      "announce_link": "https://www.instagram.com/p/DgwejCVAJVB"
+    },
+    {
+      "title": "현대해상다이렉트 안전운전 할인 퀴즈 인스타 (갓생)",
+      "link": "https://www.instagram.com/p/DgoMt4qD3Di",
+      "deadline": "2026-12-17",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-14 응모 완료",
+      "announce_link": "https://www.instagram.com/p/DgoMt4qD3Di"
+    },
+    {
+      "title": "파주시 SNS 만족도 조사 (갓생)",
+      "link": "https://www.instagram.com/p/Dgv8ee-D_3L",
+      "deadline": "2026-12-17",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://www.instagram.com/p/Dgv8ee-D_3L"
+    },
+    {
+      "title": "익산시의회 따뜻한 마음을 전해줘 (갓생)",
+      "link": "https://www.instagram.com/p/Dgy9kvvE0JU",
+      "deadline": "2026-12-18",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://www.instagram.com/p/Dgy9kvvE0JU"
+    },
+    {
+      "title": "국토교통과학기술진흥원 무엇이든 물어보세요 (갓생)",
+      "link": "https://www.instagram.com/p/Dg1EtVfBnWV",
+      "deadline": "2026-12-18",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://www.instagram.com/p/Dg1EtVfBnWV"
+    },
+    {
+      "title": "2027년 예산 기대평 (갓생)",
+      "link": "https://www.instagram.com/p/DgzI7D-HT6Y/",
+      "deadline": "2026-12-20",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://www.instagram.com/p/DgzI7D-HT6Y/"
+    },
+    {
+      "title": "울산 북구 크리스마스 선물 (갓생)",
+      "link": "https://www.instagram.com/p/Dg3tt1KSo7E",
+      "deadline": "2026-12-20",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 완료",
+      "announce_link": "https://www.instagram.com/p/Dg3tt1KSo7E"
+    },
+    {
+      "title": "산타 해공이 연말 이벤트 (갓생)",
+      "link": "https://www.instagram.com/p/DgwpFGOkkGr",
+      "deadline": "2026-12-20",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://www.instagram.com/p/DgwpFGOkkGr"
+    },
+    {
+      "title": "산림조합중앙회 구독 이벤트",
+      "link": "https://yuvent.co.kr/events/cmwvfvr342449012r1cz7lzo2",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://yuvent.co.kr/events/cmwvfvr342449012r1cz7lzo2"
+    },
+    {
+      "title": "키즈시아 만족도조사",
+      "link": "https://yuvent.co.kr/events/cmxh9bppa0i7801zt9yq53d7p",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://yuvent.co.kr/events/cmxh9bppa0i7801zt9yq53d7p"
+    },
+    {
+      "title": "부평것들 구독 응원전",
+      "link": "https://incheonzine.com/6946",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://incheonzine.com/6946"
+    },
+    {
+      "title": "용인특례시 구독 이벤트",
+      "link": "https://yuvent.co.kr/events/cmwxa67ae38o9012ntyfn0tzi",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://yuvent.co.kr/events/cmwxa67ae38o9012ntyfn0tzi"
+    },
+    {
+      "title": "HSAD 지구반상회 EP.3",
+      "link": "https://yuvent.co.kr/events/cmxho89dr052t01slc8wc7ivg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://yuvent.co.kr/events/cmxho89dr052t01slc8wc7ivg"
+    },
+    {
+      "title": "과학기술정보통신부 댓글 이벤트",
+      "link": "https://www.youtube.com/watch?v=5re0rCRV1ac",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://www.youtube.com/watch?v=5re0rCRV1ac"
+    },
+    {
+      "title": "인천 계양구 관광 설문·퀴즈 (robot_338)",
+      "link": "https://form.naver.com/response/1zoq55zrvGV",
+      "deadline": "2026-12-16",
+      "platform": "설문",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://form.naver.com/response/1zoq55zrvGV"
+    },
+    {
+      "title": "사학연금 홍보성과 측정 설문 (robot_338)",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+      "deadline": "2026-12-16",
+      "platform": "설문",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform"
+    },
+    {
+      "title": "조세심판원 우수심판례 투표 (robot_338)",
+      "link": "https://form.naver.com/response/Ab8mFY6c0tH",
+      "deadline": "2026-12-17",
+      "platform": "설문",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://form.naver.com/response/Ab8mFY6c0tH"
+    },
+    {
+      "title": "부산항만공사 부산항 10대 성과 투표 (robot_338)",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+      "deadline": "2026-12-16",
+      "platform": "설문",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform"
+    },
+    {
+      "title": "행정안전부 착한가격업소 만족도 (robot_338)",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+      "deadline": "2026-12-16",
+      "platform": "설문",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform"
+    },
+    {
+      "title": "서울역사편찬원 서울 근현대사 자료집 퀴즈",
+      "link": "https://form.naver.com/response/kT4wPbhdXG",
+      "deadline": "2026-12-15",
+      "platform": "네이버폼",
+      "entry_types": [
+        "퀴즈",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 완료",
+      "announce_link": "https://form.naver.com/response/kT4wPbhdXG"
+    },
+    {
+      "title": "국가유산진흥원 감상평 (12/15 마감)",
+      "link": "https://www.youtube.com/post/UgkxO15TKqnsaAmMtlMIC5H8tLxInRY3b_Fb",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 완료",
+      "announce_link": "https://www.youtube.com/post/UgkxO15TKqnsaAmMtlMIC5H8tLxInRY3b_Fb"
+    },
+    {
+      "title": "전통공연예술진흥재단 국악 PLAY",
+      "link": "https://www.youtube.com/post/UgkxzZJv5zTjVo_VctZhVyRu6n2R4hvIoNAI",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 완료",
+      "announce_link": "https://www.youtube.com/post/UgkxzZJv5zTjVo_VctZhVyRu6n2R4hvIoNAI"
+    },
+    {
+      "title": "기술보증기금 통합플랫폼 퀴즈",
+      "link": "https://www.youtube.com/post/Ugkx3WfA_Pfcgp4bQOKXrGI8WdGIy5LF6cNn",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 완료",
+      "announce_link": "https://www.youtube.com/post/Ugkx3WfA_Pfcgp4bQOKXrGI8WdGIy5LF6cNn"
+    },
+    {
+      "title": "롯데 LOTTE 롯데타운 라이트",
+      "link": "https://www.youtube.com/watch?v=lo7l_ER1bSE",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 완료",
+      "announce_link": "https://www.youtube.com/watch?v=lo7l_ER1bSE"
+    },
+    {
+      "title": "TIME ETF",
+      "link": "",
+      "deadline": "2026-12-15",
+      "platform": "구글폼",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "순환경제정보플랫폼 편의성 설문",
+      "link": "",
+      "deadline": "2026-12-15",
+      "platform": "네이버폼",
+      "entry_types": [
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "NH농협상호금융 NH콕뱅크",
+      "link": "",
+      "deadline": "2026-12-18",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "세븐일레븐 로스카츠산도",
+      "link": "",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "서울문화재단 구독각",
+      "link": "",
+      "deadline": "2026-12-18",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "현대글로비스 G로그",
+      "link": "",
+      "deadline": "2026-12-18",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "안양산업진흥원",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "BeFM Kids EP07",
+      "link": "",
+      "deadline": "2026-12-15",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "iM뱅크 이계모임",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "롯데하이마트",
+      "link": "",
+      "deadline": "2026-12-27",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "울산광역시 복날",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "한국전력공사",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "해양수산부 소라",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "대전광역시 꿈돌이",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "2026-12-15 응모 완료",
+      "announce_link": ""
+    },
+    {
+      "title": "한국가스공사 12월",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "한국수력원자력 퀴즈",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "한국소비자원 12월",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "한국관광공사 12월",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "부산항만공사 12월",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "KIOST",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "환경부 숏폼",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "서울특별시 숏폼",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "국립중앙과학관",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "",
+      "result": "원본 미발견 유지 (2026-12-15 저녁 루틴 재확인: 카페 31891 유튜브 항목 127~139에 이 기관 없음, 각 채널 커뮤니티·검색에서도 12/16 마감 건 없음). 원본 링크 확보 전 응모 불가",
+      "announce_link": ""
+    },
+    {
+      "title": "서울시 공공미술",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "announce_link": ""
+    },
+    {
+      "title": "시공사 닥터둠",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 발표 공개 확인 불가(스토리/DM 가능성), 알림·DM 당첨 연락 없음 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "이태리푸드마켓",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "중소기업중앙회",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "파이롯트",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "한국저작권위원회",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "announce_link": ""
+    },
+    {
+      "title": "두부든부엉이",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "",
+      "result": "팔로우만 완료, 인증폼 미완 (12/16 아침 큐 대조)",
+      "announce_link": ""
+    },
+    {
+      "title": "맥스웰하우스",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "플로리다 시트러스",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "위드썸",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "비보티비",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:04 기준 내 댓글 답글 없음, 발표 완료 여부 미확인 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "뮤지엄김치간",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "오늘의집",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 발표 공개 확인 불가(스토리/DM 가능성), 알림·DM 당첨 연락 없음 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "부산시설공단 SNS",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "",
+      "result": "SNS 설문 제출 미확인 (12/16 아침 큐 대조)",
+      "announce_link": ""
+    },
+    {
+      "title": "행정안전부 AI",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "",
+      "result": "정답 X,X,X,O,X,X 확인, 블로그 댓글/폼 미완 (12/16 아침 큐 대조)",
+      "announce_link": ""
+    },
+    {
+      "title": "할리스",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "광주은행",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "하삼동커피",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "파스쿠찌",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "슬로우래빗",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "클린디",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "건국유업",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "무드에잇",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "천혜당",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "참든",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "마니커",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "announce_link": ""
+    },
+    {
+      "title": "알집매트",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "announce_link": ""
+    },
+    {
+      "title": "펩시코리아",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "컴포즈커피",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "announce_link": ""
+    },
+    {
+      "title": "전주시",
+      "link": "",
+      "deadline": "2026-12-20",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "",
+      "result": "블로그 이웃추가·공감·댓글·폼 남음, 실제 마감 12/20 (12/16 아침 큐 대조)",
+      "announce_link": ""
+    },
+    {
+      "title": "씽유",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "",
+      "result": "팔로우만 완료, 좋아요·댓글 미완 (12/16 아침 큐 대조)",
+      "announce_link": ""
+    },
+    {
+      "title": "국립일제강제동원역사관",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "사용자필요",
+      "assignee": "",
+      "result": "댓글 완료, 폼 제출 미확인 (12/16 아침 큐 대조)",
+      "announce_link": ""
+    },
+    {
+      "title": "비앤씨마켓",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "announce_link": ""
+    },
+    {
+      "title": "메종원스이어",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "announce_link": ""
+    },
+    {
+      "title": "코스맥스",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "announce_link": ""
+    },
+    {
+      "title": "크레아팜",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
+      "announce_link": ""
+    },
+    {
+      "title": "원오브뎀",
+      "link": "",
+      "deadline": "2026-12-16",
+      "platform": "인스타그램",
+      "entry_types": [
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "",
+      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "announce_link": ""
+    },
+    {
+      "title": "LG전자 댓글 이벤트 (카페 31891-127)",
+      "link": "https://www.youtube.com/watch?v=R6p9WTUDVoY",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 저녁 루틴 응모 완료: 구독+좋아요+댓글 https://www.youtube.com/watch?v=R6p9WTUDVoY&lc=UgyzscryussCtojW2Xx4AaABAg 네이버페이 1만원권 5명 발표 12/18 고정댓글·대댓글. 별도 퀴즈 구글폼(배민 3만원 1명 등)은 휴대전화번호 필요해 미제출 https://forms.gle/vEcvmr8twZ6AVLWL8",
+      "announce_link": "https://www.youtube.com/watch?v=R6p9WTUDVoY"
+    },
+    {
+      "title": "경기도 최애 가사 댓글 이벤트 (카페 31891-130)",
+      "link": "https://www.youtube.com/watch?v=p8-DmsTDCEI",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-15 저녁 루틴 응모 완료: 구독+좋아요+댓글 https://www.youtube.com/watch?v=p8-DmsTDCEI&lc=Ugw6zZbpK4Z2l2iQDI54AaABAg 투썸 바닐라빈 라떼 50명 발표 12/17",
+      "announce_link": "https://www.youtube.com/watch?v=p8-DmsTDCEI"
+    },
+    {
+      "title": "전라남도교육청 전남광주교육2TV (카페 31891-128)",
+      "link": "https://www.youtube.com/post/UgkxdBYIm_5vT9g-tc2na8oBG7dMlvWIyCs1",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "완료 2026-12-16 폼 제출 확인",
+      "announce_link": "https://www.youtube.com/post/UgkxdBYIm_5vT9g-tc2na8oBG7dMlvWIyCs1"
+    },
+    {
+      "title": "대전시교육청 공차 이벤트 (카페 31891-133)",
+      "link": "https://www.youtube.com/post/Ugkx73aa0k2-BNhM4UloTZVmUqstqGrIc7HK",
+      "deadline": "2026-12-16",
+      "platform": "유튜브",
+      "entry_types": [
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "완료 2026-12-16 폼 제출 확인",
+      "announce_link": "https://www.youtube.com/post/Ugkx73aa0k2-BNhM4UloTZVmUqstqGrIc7HK"
+    },
+    {
+      "title": "질병관리청 아프지마TV 심폐소생술 퀴즈",
+      "link": "https://www.youtube.com/post/UgkxJujzlevvKhVNlYWSoiewXSh_n3rlXcg7?lc=UgwMwQ056BAo48DGRqd4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-16 응모 완료: 좋아요+정답 4번 댓글. 투썸 50명, 발표 12/24 커뮤니티",
+      "announce_link": "https://www.youtube.com/post/UgkxJujzlevvKhVNlYWSoiewXSh_n3rlXcg7?lc=UgwMwQ056BAo48DGRqd4AaABAg"
+    },
+    {
+      "title": "금융감독원 띵동 금융위키 EP.3",
+      "link": "https://www.youtube.com/watch?v=HTxCbMaB0Gw&lc=UgzYRXg9q7ak15LE5b14AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-16 응모 완료: 구독·좋아요·질문 댓글, 원본에 폼 없음. 메가커피 25명, 발표 12/21",
+      "announce_link": "https://www.youtube.com/watch?v=HTxCbMaB0Gw&lc=UgzYRXg9q7ak15LE5b14AaABAg"
+    },
+    {
+      "title": "한국저작권위원회 저작권TV 웹툰 계약의 정석",
+      "link": "https://www.youtube.com/post/Ugkx7CoSgK7t6tfVEMkmsMBztpJOhPFDcwgD?lc=UgwFow3nV0ujuqg2U414AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료. 남은 단계: 구글폼 https://forms.gle/xNX3DA16KEB5sk3PA 구독·댓글 캡처 업로드+이름·전화 입력 (마감 12/17). 발표 12/28(폼 안내, 카페 12/22 오기)",
+      "announce_link": "https://www.youtube.com/post/Ugkx7CoSgK7t6tfVEMkmsMBztpJOhPFDcwgD?lc=UgwFow3nV0ujuqg2U414AaABAg"
+    },
+    {
+      "title": "중앙사회서비스원 걸어서 돌봄속으로 EP.4",
+      "link": "https://www.youtube.com/watch?v=W1q_49j9lXc&lc=UgzVLdw65gqBCb4mqgR4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료(정답 1번). 남은 단계: 구글폼 https://forms.gle/E8FxWEiWsqUeK6Vu5 캡처 업로드+개인정보 입력 (마감 12/17). 카톡 채널 추가는 선택. 발표 12/22",
+      "announce_link": "https://www.youtube.com/watch?v=W1q_49j9lXc&lc=UgzVLdw65gqBCb4mqgR4AaABAg"
+    },
+    {
+      "title": "한국여성경제인협회 S.H.E.O 감상노트",
+      "link": "https://www.youtube.com/watch?v=jRsxZ1tkvzY&lc=UgzlgL6nHu7pA73n4CV4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료. 남은 단계: 네이버폼 https://naver.me/58qKKccV 구독·댓글 캡처+이름·휴대폰 입력, 네이버 로그인 필요해 폰 브라우저 (마감 12/17). 발표 12/18",
+      "announce_link": "https://www.youtube.com/watch?v=jRsxZ1tkvzY&lc=UgzlgL6nHu7pA73n4CV4AaABAg"
+    },
+    {
+      "title": "산업연구원 2027 경제산업전망 기대평",
+      "link": "https://www.youtube.com/watch?v=xB0LbOXQ9AM&lc=Ugz8O5eB6qqV3hUGZKd4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료. 남은 단계: 구글폼 https://forms.gle/H17xxwdmGST68NCbA 캡처 업로드+전화번호 입력 (마감 12/17). 발표 12/21",
+      "announce_link": "https://www.youtube.com/watch?v=xB0LbOXQ9AM&lc=Ugz8O5eB6qqV3hUGZKd4AaABAg"
+    },
+    {
+      "title": "한국건강증진개발원 더건강한컷 EP.7",
+      "link": "https://www.youtube.com/watch?v=XrALsvNsv8k&lc=UgzSzsgjz8A9aHfUKHB4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료(정답 1티스푼). 남은 단계: 구글폼 https://forms.gle/1rYubT53R9DUiv5z8 구독·댓글 캡처+이름·연락처 입력 (마감 12/17). 발표 12/21 이후 개별 안내",
+      "announce_link": "https://www.youtube.com/watch?v=XrALsvNsv8k&lc=UgzSzsgjz8A9aHfUKHB4AaABAg"
+    },
+    {
+      "title": "국립울진해양과학관 인스타",
+      "link": "https://www.instagram.com/p/Dgv52xeE7o0",
+      "deadline": "2026-12-17",
+      "platform": "인스타그램",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "팔로우·좋아요·댓글 완료(extremejw82). 남은 단계: 네이버 투표폼 https://naver.me/5fdfxhOO 작성, 네이버 로그인 필요해 폰 브라우저 (마감 12/17). 보조배터리 20명, 발표 12/21",
+      "announce_link": "https://www.instagram.com/p/Dgv52xeE7o0"
     }
   ]
 }
