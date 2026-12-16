@@ -636,7 +636,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[굽네] 파떡치와 사르보나라 조합 소개 이벤트",
@@ -647,7 +648,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[그라운드테크] 그라운드테크 풋살 OX 퀴즈",
@@ -658,7 +660,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[이마트24] 여기 내 딸기 취향 하나쯤은 있을껄?",
@@ -669,7 +672,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[곱창고] 곱창고 초성 퀴즈 이벤트",
