@@ -345,8 +345,8 @@
       ],
       "link": "https://www.youtube.com/watch?v=luI7FE7NPhM",
       "platform": "유튜브",
-      "result": "댓글 게시 완료 2026-12-14 https://www.youtube.com/watch?v=luI7FE7NPhM&lc=UgyO4CDnxM4QmOCWE3h4AaABAg, 네이버 응모폼 제출 남음 https://form.naver.com/response/3fhWonkR07V",
-      "status": "진행중",
+      "result": "완료 2026-12-16 폼 제출 확인",
+      "status": "발표대기",
       "title": "KICT 구독자가 뽑은 올해의 영상",
       "announce_link": "https://www.youtube.com/watch?v=luI7FE7NPhM"
     },
@@ -736,7 +736,7 @@
       "announce_link": "https://blog.naver.com/dbins_promy/224499363579"
     },
     {
-      "assignee": "Muse",
+      "assignee": "포근이",
       "deadline": "2026-12-22",
       "entry_types": [
         "구독·팔로우",
@@ -745,7 +745,7 @@
       ],
       "link": "https://www.youtube.com/post/Ugkxgk2KlPswpGVoExgPykx4pJw1DwNbP9H6",
       "platform": "유튜브",
-      "result": "2026-12-16 응모 완료 (타지역 서명, 캡처 폼 제출)",
+      "result": "응모 완료 2026-12-14 (댓글+구독캡처+폼 제출)",
       "status": "발표대기",
       "title": "전남광주통합특별시 10만 구독자",
       "announce_link": "https://www.youtube.com/post/Ugkxgk2KlPswpGVoExgPykx4pJw1DwNbP9H6"
@@ -758,9 +758,9 @@
       "entry_types": [
         "설문·폼 제출"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료 (타지역 서명, 캡처 폼 제출)",
+      "status": "대기",
+      "assignee": "",
+      "result": "블로그 이벤트 25개(2026-12-14)에서 추가, 원본 대조 필요",
       "announce_link": "https://blog.naver.com/gjbukgu/224503743645"
     },
     {
@@ -799,9 +799,9 @@
       "entry_types": [
         "퀴즈"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": "",
+      "result": "블로그 이벤트 25개(2026-12-14)에서 추가, 원본 대조 필요",
       "announce_link": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html"
     },
     {
@@ -812,8 +812,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
-      "assignee": "Muse",
+      "status": "대기",
+      "assignee": "",
       "result": "짠돌이카페 SNS방에서 추가, 마감·조건 원본 대조 필요",
       "announce_link": "https://www.youtube.com/shorts/MyP60xxoPQw"
     },
@@ -825,8 +825,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
-      "assignee": "Muse",
+      "status": "대기",
+      "assignee": "",
       "result": "짠돌이카페 SNS방에서 추가, 마감·조건 원본 대조 필요",
       "announce_link": "https://youtube.com/post/UgkxiH6-fHxbqRq5yBwLlSf0UIoJivU_4fFq"
     },
@@ -904,8 +904,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
-      "assignee": "Muse",
+      "status": "대기",
+      "assignee": "",
       "result": "짠돌이카페 SNS방에서 추가, 마감·조건 원본 대조 필요",
       "announce_link": "https://youtube.com/post/UgkxqR6QFxBsI4daeS7BVjT4_AQWhON5X0eH"
     },
@@ -955,9 +955,9 @@
         "구독·팔로우",
         "댓글"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": null,
+      "result": "원본 대조 필요(월급쟁이 카페 2026-12-14)",
       "announce_link": "https://cafe.naver.com/onepieceholicplus/6261960"
     },
     {
@@ -1126,9 +1126,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": null,
+      "result": "원본 대조 필요(갓생 카페 2026-12-14)",
       "announce_link": "https://www.instagram.com/p/Dgvc3O1zWK0"
     },
     {
@@ -1139,8 +1139,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
-      "assignee": "Muse",
+      "status": "대기",
+      "assignee": null,
       "result": "원본 대조 필요(갓생 카페 2026-12-14)",
       "announce_link": "https://www.instagram.com/p/DgY5DVMkgY3"
     },
@@ -2418,8 +2418,8 @@
         "설문·폼 제출"
       ],
       "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료 (타지역 서명, 캡처 폼 제출)",
+      "assignee": "포근이",
+      "result": "완료 2026-12-16 폼 제출 확인",
       "announce_link": "https://www.youtube.com/post/UgkxdBYIm_5vT9g-tc2na8oBG7dMlvWIyCs1"
     },
     {
@@ -2432,9 +2432,9 @@
         "인증 캡처",
         "설문·폼 제출"
       ],
-      "status": "사용자필요",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "2026-12-15 저녁 루틴: 공차 블랙 밀크티+펄 L 20명 발표 12/17. 구독 인증+댓글 캡처 2장을 네이버폼 https://naver.me/G3vjKVe3 에 첨부해야 해 미게시·미제출. 12/14 완료한 대전광역시교육청 게시물 건과 별개로 보임",
+      "result": "완료 2026-12-16 폼 제출 확인",
       "announce_link": "https://www.youtube.com/post/Ugkx73aa0k2-BNhM4UloTZVmUqstqGrIc7HK"
     }
   ],
