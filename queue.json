@@ -9,8 +9,9 @@
       "priority_score": 1,
       "priority_label": "1순위(모음)",
       "deadline": "2026-12-17",
-      "status": "진행중",
-      "assignee": "Muse"
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "사용자 패스 지시. TOUR ONEPASS 로그인 필요, 애플 계정 잠김"
     },
     {
       "title": "[부산동구청] 2027 동구 북항, 새해를 열다 새해 소원 공유 이벤트",
@@ -252,8 +253,9 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
-      "assignee": "Muse"
+      "status": "발표대기",
+      "assignee": "Muse",
+      "result": "인스타 팔로우·좋아요·댓글 완료. 발표 2026-12-18"
     },
     {
       "title": "이벤트 응모 안내",
@@ -264,8 +266,9 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
-      "assignee": "Muse"
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "link가 suto.co.kr라 접속 금지로 건너뜀"
     },
     {
       "title": "[KBS Joy] 끼리끼리 시즌2 런칭 인증 이벤트",
@@ -276,8 +279,9 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
-      "assignee": "Muse"
+      "status": "사용자필요",
+      "assignee": "Muse",
+      "result": "2026-12-17 21:00-23:59 생방송 화면 사진 유료문자 #7733 필요"
     },
     {
       "title": "[대한체육회 스포츠클럽부] 스포츠클럽 유튜브 깜짝 이벤트",
