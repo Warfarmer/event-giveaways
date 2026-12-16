@@ -9,9 +9,9 @@
         "구독·팔로우",
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "포근이",
-      "result": "2026-12-13 응모 완료 (포근이)",
+      "result": "2026-12-16 발표 확인: 미당첨 (타 댓글 당첨 답글 확인, 내 댓글 답글 없음)",
       "announce_link": "https://www.youtube.com/watch?v=A4pqdg43D1Y&lc=UgzdJcZBosGHTuKNQd94AaABAg"
     },
     {
@@ -52,9 +52,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "포근이",
-      "result": "2026-12-13 응모 완료 (포근이)",
+      "result": "2026-12-16 발표 확인: 미당첨 (고정댓글 명단 10명에 없음)",
       "announce_link": "https://www.youtube.com/watch?v=1sw-manEFvo"
     },
     {
@@ -203,10 +203,10 @@
         "댓글",
         "설문·폼 제출"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "포근이",
-      "result": "2026-12-13 응모 완료 (포근이)",
-      "announce_link": "https://www.youtube.com/post/UgkxLb9LCkAlx1KSjlXCTgkchUZOkHpOEH0j"
+      "result": "2026-12-16 발표 확인: 미당첨 (이미지 명단 25명에 없음)",
+      "announce_link": "https://www.youtube.com/post/UgkxZxZbsWQBmXiI9q-PxQPtyyltHQc81jAD"
     },
     {
       "title": "국립민속박물관 쇼츠1",
@@ -248,9 +248,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "포근이",
-      "result": "2026-12-13 응모 완료 (포근이)",
+      "result": "2026-12-16 발표 확인: 미당첨 (고정댓글 명단 10명에 없음)",
       "announce_link": "https://www.youtube.com/watch?v=RgK-I1qpIG8"
     },
     {
@@ -758,9 +758,9 @@
       "entry_types": [
         "설문·폼 제출"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": "",
+      "result": "블로그 이벤트 25개(2026-12-14)에서 추가, 원본 대조 필요",
       "announce_link": "https://blog.naver.com/gjbukgu/224503743645"
     },
     {
@@ -799,9 +799,9 @@
       "entry_types": [
         "퀴즈"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": "",
+      "result": "블로그 이벤트 25개(2026-12-14)에서 추가, 원본 대조 필요",
       "announce_link": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html"
     },
     {
@@ -812,9 +812,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "대기",
       "assignee": "",
-      "result": "2026-12-16 응모 완료",
+      "result": "짠돌이카페 SNS방에서 추가, 마감·조건 원본 대조 필요",
       "announce_link": "https://www.youtube.com/shorts/MyP60xxoPQw"
     },
     {
@@ -825,9 +825,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "대기",
       "assignee": "",
-      "result": "2026-12-16 응모 완료",
+      "result": "짠돌이카페 SNS방에서 추가, 마감·조건 원본 대조 필요",
       "announce_link": "https://youtube.com/post/UgkxiH6-fHxbqRq5yBwLlSf0UIoJivU_4fFq"
     },
     {
@@ -851,9 +851,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "종료",
-      "assignee": "Muse",
-      "result": "2026-12-15 마감 확인",
+      "status": "대기",
+      "assignee": "",
+      "result": "원본 대조 실패, 집계상 2026-11-30 마감으로 종료 가능성 큼, 대기 유지",
       "announce_link": "https://youtu.be/oegA1365om4"
     },
     {
@@ -864,9 +864,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": "",
+      "result": "원본 게시글 잘려 세부 조건 미확인, 집계 분류 인증샷, 대기 유지",
       "announce_link": "https://youtube.com/post/UgkxYXoawdwJTS-TPPwPfIiezoi-yIbVaa7B"
     },
     {
@@ -891,9 +891,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": "",
+      "result": "원본 대조 실패(조회 제한), 마감·조건 미확인, 대기 유지",
       "announce_link": "https://youtu.be/aNkwURG6Cvo"
     },
     {
@@ -904,9 +904,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "대기",
       "assignee": "",
-      "result": "2026-12-16 응모 완료",
+      "result": "짠돌이카페 SNS방에서 추가, 마감·조건 원본 대조 필요",
       "announce_link": "https://youtube.com/post/UgkxqR6QFxBsI4daeS7BVjT4_AQWhON5X0eH"
     },
     {
@@ -941,9 +941,9 @@
       "deadline": null,
       "platform": "유튜브",
       "entry_types": [],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": null,
+      "result": "원본 대조 필요(짠돌이 2026-12-14)",
       "announce_link": "https://m.cafe.naver.com/ca-fe/web/cafes/14028420/articles/3227204?menuid=1763&boardtype=L"
     },
     {
@@ -955,9 +955,9 @@
         "구독·팔로우",
         "댓글"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": null,
+      "result": "원본 대조 필요(월급쟁이 카페 2026-12-14)",
       "announce_link": "https://cafe.naver.com/onepieceholicplus/6261960"
     },
     {
@@ -1126,9 +1126,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
-      "assignee": "Muse",
-      "result": "2026-12-16 응모 완료",
+      "status": "대기",
+      "assignee": null,
+      "result": "원본 대조 필요(갓생 카페 2026-12-14)",
       "announce_link": "https://www.instagram.com/p/Dgvc3O1zWK0"
     },
     {
@@ -1139,9 +1139,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "종료",
+      "status": "대기",
       "assignee": null,
-      "result": "친구 태그 필요해 패스",
+      "result": "원본 대조 필요(갓생 카페 2026-12-14)",
       "announce_link": "https://www.instagram.com/p/DgY5DVMkgY3"
     },
     {
@@ -1714,7 +1714,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 발표 공개 확인 불가(스토리/DM 가능성), 알림·DM 당첨 연락 없음 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1727,7 +1727,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1740,7 +1740,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1753,7 +1753,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1764,9 +1764,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 명단 직접 확인, extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -1803,9 +1803,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 명단 직접 확인, extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -1816,9 +1816,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 명단 직접 확인, extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -1831,7 +1831,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1842,9 +1842,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 게시물 명단에 extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -1857,7 +1857,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1870,7 +1870,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1896,7 +1896,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:04 기준 내 댓글 답글 없음, 발표 완료 여부 미확인 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1909,7 +1909,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1922,7 +1922,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 발표 공개 확인 불가(스토리/DM 가능성), 알림·DM 당첨 연락 없음 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -1946,9 +1946,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "사용자필요",
+      "status": "종료",
       "assignee": "",
-      "result": "댓글 완료, 캡처 인증폼 제출 미확인 (12/16 아침 큐 대조)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 명단 직접 확인, extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -1959,10 +1959,10 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
-      "announce_link": ""
+      "status": "종료",
+      "assignee": "포근이",
+      "result": "2026-12-16 발표 확인: 미당첨 (이미지 명단 25명에 없음)",
+      "announce_link": "https://www.youtube.com/post/UgkxZxZbsWQBmXiI9q-PxQPtyyltHQc81jAD"
     },
     {
       "title": "행정안전부 AI",
@@ -1987,7 +1987,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2000,7 +2000,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2013,7 +2013,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2026,7 +2026,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2039,7 +2039,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2052,7 +2052,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2065,7 +2065,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2076,9 +2076,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "사용자필요",
+      "status": "종료",
       "assignee": "",
-      "result": "댓글 완료, 투표폼 제출 미확인 (12/16 아침 큐 대조)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 명단 직접 확인, extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -2091,7 +2091,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2104,7 +2104,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2117,7 +2117,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2141,9 +2141,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "대기",
-      "assignee": "",
-      "result": "사용자 목록 추가, 원본 대조 필요",
+      "status": "종료",
+      "assignee": "포근이",
+      "result": "2026-12-16 발표 확인: 미당첨 (중복 목록, 재응모 금지)",
       "announce_link": ""
     },
     {
@@ -2167,9 +2167,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 명단 직접 확인, extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -2182,7 +2182,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2206,9 +2206,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "발표대기",
+      "status": "종료",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 명단 직접 확인, extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -2232,9 +2232,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "사용자필요",
+      "status": "종료",
       "assignee": "",
-      "result": "댓글 완료, 캡처 인증폼 제출 미확인 (12/16 아침 큐 대조)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 명단 직접 확인, extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -2271,9 +2271,9 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "사용자필요",
+      "status": "종료",
       "assignee": "",
-      "result": "댓글 완료, 폼·친구태그·리그램 미완 (12/16 아침 큐 대조)",
+      "result": "2026-12-16 발표 확인: 미당첨 (발표 명단 직접 확인, extremejw82 없음)",
       "announce_link": ""
     },
     {
@@ -2351,7 +2351,7 @@
       ],
       "status": "발표대기",
       "assignee": "",
-      "result": "2026-12-15 응모 완료 (12/16 아침 큐 대조로 상태 정정)",
+      "result": "2026-12-15 응모 완료. 2026-12-16 19:15 기준 발표 게시물 미게시 — 재확인 필요",
       "announce_link": ""
     },
     {
@@ -2436,7 +2436,130 @@
       "assignee": "포근이",
       "result": "완료 2026-12-16 폼 제출 확인",
       "announce_link": "https://www.youtube.com/post/Ugkx73aa0k2-BNhM4UloTZVmUqstqGrIc7HK"
+    },
+    {
+      "title": "질병관리청 아프지마TV 심폐소생술 퀴즈",
+      "link": "https://www.youtube.com/post/UgkxJujzlevvKhVNlYWSoiewXSh_n3rlXcg7?lc=UgwMwQ056BAo48DGRqd4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-16 응모 완료: 좋아요+정답 4번 댓글. 투썸 50명, 발표 12/24 커뮤니티",
+      "announce_link": "https://www.youtube.com/post/UgkxJujzlevvKhVNlYWSoiewXSh_n3rlXcg7?lc=UgwMwQ056BAo48DGRqd4AaABAg"
+    },
+    {
+      "title": "금융감독원 띵동 금융위키 EP.3",
+      "link": "https://www.youtube.com/watch?v=HTxCbMaB0Gw&lc=UgzYRXg9q7ak15LE5b14AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글"
+      ],
+      "status": "발표대기",
+      "assignee": "포근이",
+      "result": "2026-12-16 응모 완료: 구독·좋아요·질문 댓글, 원본에 폼 없음. 메가커피 25명, 발표 12/21",
+      "announce_link": "https://www.youtube.com/watch?v=HTxCbMaB0Gw&lc=UgzYRXg9q7ak15LE5b14AaABAg"
+    },
+    {
+      "title": "한국저작권위원회 저작권TV 웹툰 계약의 정석",
+      "link": "https://www.youtube.com/post/Ugkx7CoSgK7t6tfVEMkmsMBztpJOhPFDcwgD?lc=UgwFow3nV0ujuqg2U414AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료. 남은 단계: 구글폼 https://forms.gle/xNX3DA16KEB5sk3PA 구독·댓글 캡처 업로드+이름·전화 입력 (마감 12/17). 발표 12/28(폼 안내, 카페 12/22 오기)",
+      "announce_link": "https://www.youtube.com/post/Ugkx7CoSgK7t6tfVEMkmsMBztpJOhPFDcwgD?lc=UgwFow3nV0ujuqg2U414AaABAg"
+    },
+    {
+      "title": "중앙사회서비스원 걸어서 돌봄속으로 EP.4",
+      "link": "https://www.youtube.com/watch?v=W1q_49j9lXc&lc=UgzVLdw65gqBCb4mqgR4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료(정답 1번). 남은 단계: 구글폼 https://forms.gle/E8FxWEiWsqUeK6Vu5 캡처 업로드+개인정보 입력 (마감 12/17). 카톡 채널 추가는 선택. 발표 12/22",
+      "announce_link": "https://www.youtube.com/watch?v=W1q_49j9lXc&lc=UgzVLdw65gqBCb4mqgR4AaABAg"
+    },
+    {
+      "title": "한국여성경제인협회 S.H.E.O 감상노트",
+      "link": "https://www.youtube.com/watch?v=jRsxZ1tkvzY&lc=UgzlgL6nHu7pA73n4CV4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료. 남은 단계: 네이버폼 https://naver.me/58qKKccV 구독·댓글 캡처+이름·휴대폰 입력, 네이버 로그인 필요해 폰 브라우저 (마감 12/17). 발표 12/18",
+      "announce_link": "https://www.youtube.com/watch?v=jRsxZ1tkvzY&lc=UgzlgL6nHu7pA73n4CV4AaABAg"
+    },
+    {
+      "title": "산업연구원 2027 경제산업전망 기대평",
+      "link": "https://www.youtube.com/watch?v=xB0LbOXQ9AM&lc=Ugz8O5eB6qqV3hUGZKd4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료. 남은 단계: 구글폼 https://forms.gle/H17xxwdmGST68NCbA 캡처 업로드+전화번호 입력 (마감 12/17). 발표 12/21",
+      "announce_link": "https://www.youtube.com/watch?v=xB0LbOXQ9AM&lc=Ugz8O5eB6qqV3hUGZKd4AaABAg"
+    },
+    {
+      "title": "한국건강증진개발원 더건강한컷 EP.7",
+      "link": "https://www.youtube.com/watch?v=XrALsvNsv8k&lc=UgzSzsgjz8A9aHfUKHB4AaABAg",
+      "deadline": "2026-12-17",
+      "platform": "유튜브",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "인증 캡처",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "댓글 완료(정답 1티스푼). 남은 단계: 구글폼 https://forms.gle/1rYubT53R9DUiv5z8 구독·댓글 캡처+이름·연락처 입력 (마감 12/17). 발표 12/21 이후 개별 안내",
+      "announce_link": "https://www.youtube.com/watch?v=XrALsvNsv8k&lc=UgzSzsgjz8A9aHfUKHB4AaABAg"
+    },
+    {
+      "title": "국립울진해양과학관 인스타",
+      "link": "https://www.instagram.com/p/Dgv52xeE7o0",
+      "deadline": "2026-12-17",
+      "platform": "인스타그램",
+      "entry_types": [
+        "구독·팔로우",
+        "댓글",
+        "설문·폼 제출"
+      ],
+      "status": "사용자필요",
+      "assignee": "포근이",
+      "result": "팔로우·좋아요·댓글 완료(extremejw82). 남은 단계: 네이버 투표폼 https://naver.me/5fdfxhOO 작성, 네이버 로그인 필요해 폰 브라우저 (마감 12/17). 보조배터리 20명, 발표 12/21",
+      "announce_link": "https://www.instagram.com/p/Dgv52xeE7o0"
     }
   ],
-  "updated_at": "2026-12-15T09:19:00+09:00"
+  "updated_at": "2026-12-16T19:15:00+09:00"
 }
