@@ -532,7 +532,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[이옴] 이옴 트러블 키트 증정 이벤트",
@@ -543,7 +544,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[피에르 에르메 코리아] Christmas with Pierre Hermé Paris",
@@ -554,7 +556,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[힌스] 잼 투 글라이드 립밤 댓글 이벤트",
@@ -565,7 +568,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse"
     },
     {
       "title": "[즈윌링 코리아] 연말 주방 퀴즈 이벤트",
