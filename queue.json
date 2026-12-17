@@ -90,10 +90,10 @@
       "platform": "홈페이지",
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
-      "deadline": "2026-12-17",
-      "status": "진행중",
+      "deadline": "2026-12-25",
+      "status": "사용자필요",
       "assignee": "Muse",
-      "result": "막힘: 네이버 폼 로그인 환경 차단(클라우드). 폰 브라우저 제출 필요"
+      "result": "폼 기간 2026-12-16~12-25로 오늘 마감 아님. SNS 공유 링크·캡처, 설문 6문항, 개인정보 제3자 제공 동의((주)시그널에이) 필요. CU 2만원권 20명."
     },
     {
       "title": "[한국여성경제인협회] S.H.E.O 감상노트 이벤트",
@@ -227,9 +227,9 @@
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "Muse",
-      "result": "부분: 인스타 팔로우+유튜브 구독 완료, 인증 캡처 2개 필요. 발표 2026-12-18",
+      "result": "인스타 팔로우·유튜브 구독 캡처 2장 첨부 구글폼 제출 확인(응답이 기록되었습니다). 발표 2026-12-18, 쿠팡이츠 3만원 50명.",
       "announce_link": "https://www.instagram.com/wowjejusi/"
     },
     {
@@ -559,9 +559,9 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "Muse",
-      "result": "막힘 DVDPrime Cloudflare 보안확인 통과 실패. 발표 12.18",
+      "result": "@xiaomi.korea 팔로우·좋아요·기대 댓글 완료. 발표 2026-12-18 스토리+DM, CGV 2매 1명·스타벅스 5명. https://www.instagram.com/p/Dg6co4Ro8mf/",
       "announce_link": "https://dvdprime.com/g2/bbs/board.php?bo_table=dpevent&wr_id=93881"
     },
     {
@@ -651,9 +651,9 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "Muse",
-      "result": "친구태그 필수+리포스트 2주 유지"
+      "result": "@mandarinaduck_kr 팔로우·좋아요·리포스트(2주 유지)·친구태그 댓글 완료. CUBE S 캐리어 3명. https://www.instagram.com/p/DgygeP3k-vv/"
     },
     {
       "title": "[콩카페] NEW 스틱커피 출시 기념 이벤트!",
@@ -664,9 +664,9 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "Muse",
-      "result": "친구태그 필수"
+      "result": "@congcaphe_kr 팔로우·좋아요·친구태그 댓글 완료. 발표 2026-12-19, NEW 스틱커피 20명. https://www.instagram.com/p/DgzWQrKEuR5/"
     },
     {
       "title": "[곶감정] 곶감정 이벤트",
@@ -690,9 +690,9 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "Muse",
-      "result": "친구 소환 필수"
+      "result": "@the___goobster 팔로우·좋아요·친구소환 댓글 완료. 발표 2026-12-18, 기프티콘 5명. https://www.instagram.com/reel/Dg1R4hXzqf8/"
     },
     {
       "title": "[그라운드테크] 그라운드테크 풋살 OX 퀴즈",
@@ -4242,13 +4242,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
       "assignee": "Muse",
-      "result": "구독·댓글 완료, 캡처 폼 보류"
+      "result": "구독·좋아요·댓글, 댓글 캡처 첨부 네이버폼 제출 확인. 발표 2026-12-22, 메가커피 카페라떼 10명."
     },
     {
       "title": "대상그룹 청춘의 밥 EP.02",
