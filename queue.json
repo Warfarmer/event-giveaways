@@ -4812,10 +4812,11 @@
    "link": "https://campaign.daum-kg.net/2026seoulnews/",
    "platform": "홈페이지",
    "deadline": "2026-12-18",
-   "status": "진행중",
+   "status": "발표대기",
    "source": "koreagift 12/18목록",
    "entry_types": [],
-   "assignee": "Muse"
+   "assignee": "Muse",
+   "result": "응모 완료"
   },
   {
    "title": "[투어전북] 전북 뉴스레터 구독",
@@ -4994,36 +4995,40 @@
    "link": "https://www.instagram.com/p/DgYpKDXE6tO",
    "platform": "인스타그램",
    "deadline": "2026-12-18",
-   "status": "작업 대기",
+   "status": "진행중",
    "source": "koreagift 12/18목록",
-   "entry_types": []
+   "entry_types": [],
+   "assignee": "Muse"
   },
   {
    "title": "[한국도로공사] 캐릭터 변천사 순서",
    "link": "https://www.instagram.com/p/DgooUTRPsk7",
    "platform": "인스타그램",
    "deadline": "2026-12-18",
-   "status": "작업 대기",
+   "status": "진행중",
    "source": "koreagift 12/18목록",
-   "entry_types": []
+   "entry_types": [],
+   "assignee": "Muse"
   },
   {
    "title": "[삼성청년SWAI아카데미] 싸피 캐릭터 이름",
    "link": "https://www.instagram.com/p/DgrLhFrP5-X",
    "platform": "인스타그램",
    "deadline": "2026-12-18",
-   "status": "작업 대기",
+   "status": "진행중",
    "source": "koreagift 12/18목록",
-   "entry_types": []
+   "entry_types": [],
+   "assignee": "Muse"
   },
   {
    "title": "[한국환경공단] 환경공단 미션 맞히기",
    "link": "https://www.instagram.com/p/Dg6yDuCo0Nm",
    "platform": "인스타그램",
    "deadline": "2026-12-18",
-   "status": "작업 대기",
+   "status": "진행중",
    "source": "koreagift 12/18목록",
-   "entry_types": []
+   "entry_types": [],
+   "assignee": "Muse"
   },
   {
    "title": "[정읍시정신건강복지센터] 가로세로 낱말퀴즈",
