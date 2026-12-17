@@ -651,7 +651,7 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
+      "status": "진행중",
       "assignee": "Muse",
       "result": "친구태그 필수+리포스트 2주 유지"
     },
@@ -664,7 +664,7 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
+      "status": "진행중",
       "assignee": "Muse",
       "result": "친구태그 필수"
     },
@@ -690,7 +690,7 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
+      "status": "진행중",
       "assignee": "Muse",
       "result": "친구 소환 필수"
     },
