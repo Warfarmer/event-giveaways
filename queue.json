@@ -117,9 +117,9 @@
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "발표대기",
       "assignee": "Muse",
-      "result": "댓글 완료 팔로우 제한 캡처 보류"
+      "result": "기응모 확인 2026-12-17: 폼에 이미 참여하셨습니다 표시, 오전 완료 건과 동일 이벤트. 발표 12/18 인스타 게시물, 이디야 토피넛 라떼 R 50명."
     },
     {
       "title": "[중앙사회서비스원] 걸어서 돌봄속으로 EP.4 +F",
@@ -1261,9 +1261,9 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "사용자필요",
       "assignee": "Muse",
-      "result": "부분 댓글완료 스토리·캡처·폼 필요 발표12.18",
+      "result": "확인 2026-12-17: 오늘 마감, 발표 12/18 홈페이지, 네이버페이 상품권 30명. 본인 음식 사진 스토리에 식생활교실 이모티콘 스티커+@atstory.official 태그 후 캡처 필요. 폼은 성함·연락처·스토리 캡처·개인정보 동의(수집 항목만 명시). 캡처 받으면 제출 가능.",
       "announce_link": "https://www.instagram.com/p/Dgy3OuvPm_I/"
     },
     {
@@ -1345,9 +1345,9 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "사용자필요",
       "assignee": "Muse",
-      "result": "막힘 국민생각함 로그인 필요",
+      "result": "확인 2026-12-17: 오늘 마감, 커피쿠폰 1만원 10명. 국민생각함 로그인 필수라 투표 못 함. 로그인 가능하면 우수사례 2문항 선택 투표.",
       "announce_link": "https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid"
     },
     {
@@ -2059,10 +2059,10 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "진행중",
+      "status": "사용자필요",
       "assignee": "Muse",
       "announce_link": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
-      "result": "막힘 설문 링크 리다이렉트 제출 불가"
+      "result": "확인 2026-12-17: 설문 직접 링크가 홈페이지로 리다이렉트되고 홈페이지 팝업·배너에서도 설문을 찾지 못해 진입 불가. 오늘 마감으로 알려졌으나 원본 확인 못 함."
     },
     {
       "title": "[보상나라] 보상나라가 준비한 밸런스 게임 하고",
