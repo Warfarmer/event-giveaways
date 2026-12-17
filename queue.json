@@ -117,7 +117,7 @@
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
+      "status": "진행중",
       "assignee": "Muse",
       "result": "댓글 완료 팔로우 제한 캡처 보류"
     },
@@ -1261,8 +1261,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
-      "assignee": "포근이",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "부분 댓글완료 스토리·캡처·폼 필요 발표12.18",
       "announce_link": "https://www.instagram.com/p/Dgy3OuvPm_I/"
     },
@@ -1345,8 +1345,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
-      "assignee": "포근이",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "막힘 국민생각함 로그인 필요",
       "announce_link": "https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid"
     },
@@ -2059,8 +2059,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
-      "assignee": "포근이",
+      "status": "진행중",
+      "assignee": "Muse",
       "announce_link": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
       "result": "막힘 설문 링크 리다이렉트 제출 불가"
     },
