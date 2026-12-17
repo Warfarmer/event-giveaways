@@ -91,8 +91,8 @@
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
-      "assignee": "포근이",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "막힘: 네이버 폼 로그인 환경 차단(클라우드). 폰 브라우저 제출 필요"
     },
     {
@@ -227,8 +227,8 @@
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
-      "assignee": "포근이",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "부분: 인스타 팔로우+유튜브 구독 완료, 인증 캡처 2개 필요. 발표 2026-12-18",
       "announce_link": "https://www.instagram.com/wowjejusi/"
     },
@@ -559,8 +559,8 @@
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
-      "assignee": "포근이",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "막힘 DVDPrime Cloudflare 보안확인 통과 실패. 발표 12.18",
       "announce_link": "https://dvdprime.com/g2/bbs/board.php?bo_table=dpevent&wr_id=93881"
     },
@@ -4242,12 +4242,12 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
+      "status": "진행중",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이",
+      "assignee": "Muse",
       "result": "구독·댓글 완료, 캡처 폼 보류"
     },
     {
