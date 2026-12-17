@@ -4731,11 +4731,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "안산시 4만 팔로워",
@@ -4743,11 +4744,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "숭실사이버대학교 퀴즈",
@@ -4755,11 +4757,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     }
   ]
 }
