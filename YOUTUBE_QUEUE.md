@@ -8,9 +8,9 @@
 - [발표대기] 2026-12-18 대한민국 대법원 구독+좋아요+댓글+구글폼 제출 완료 https://www.youtube.com/watch?v=JVXEDqgwys8&lc=UgwM0o0M7pQZ1wGV4U94AaABAg
 - [발표대기] 2026-12-18 서울우리소리박물관 새야새야 좋아요+댓글 https://www.youtube.com/watch?v=UHgHqd-UVTU&lc=UgzI-3NLCFTYz3KE8Tp4AaABAg
 - [진행중] 2026-12-20 김해시TV 구독+댓글+캡처 완료 https://www.youtube.com/watch?v=IQZDM3IYtTE&lc=UgxDkqgn66nEiIQOAlx4AaABAg 네이버폼 https://m.site.naver.com/2mLXq 남음
-- [대기] 2026-12-20 청주시 유튜브 댓글 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6258943
-- [대기] 2026-12-20 돌문화공원 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6258028
-- [대기] 2026-12-24 소상공인시장진흥공단 공식 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6261960
+- [진행중] 2026-12-20 청주시 구독+댓글+캡처 완료 네이버폼 https://naver.me/x4lgUM0L 남음(폰)
+- [진행중] 2026-12-20 제주돌문화공원 구독정보 공개 설정 결정 필요로 멈춤
+- [진행중] 2026-12-24 소상공인시장진흥공단 구독+댓글+캡처 완료 네이버폼 https://naver.me/5LQCryiN 남음(폰, 댓글 대상 영상 확인 필요)
 - [발표대기] 2026-12-31 모비템-MOBITEM https://www.youtube.com/watch?v=a1Do_SZvqyA 댓글 https://www.youtube.com/watch?v=a1Do_SZvqyA&lc=UgzQc9I4wG89sc7sMAF4AaABAg
 - [진행중] 2026-12-18 의정부시 댓글 완료 https://www.youtube.com/watch?v=MyP60xxoPQw&lc=UgxjtnXzsUOj4KD5M8Z4AaABAg 네이버설문 https://naver.me/xaTj2kfM 남음(폰)
 - [진행중] 2026-12-20 한국청소년정책연구원 구독+댓글+캡처 완료 https://www.youtube.com/watch?v=AOKrrPwb60A&lc=Ugwef1u4wM-9tTjRwQh4AaABAg 네이버폼 https://naver.me/FlBKiX03 남음(폰)
@@ -20,5 +20,5 @@
 - [대기] 마감미확인 대구TV 시민의삶 ep.30 https://youtu.be/I0fDZmVtEY0
 - [발표대기] 2026-12-18 한성자동차 구독+좋아요+댓글 완료 https://www.youtube.com/watch?v=aNkwURG6Cvo&lc=Ugzdj6uSp9Mk3hx6R_p4AaABAg
 - [진행중] 2026-12-27 오산시 구독+알림+댓글+캡처 완료 https://www.youtube.com/watch?v=o-Jw2Vzmx_M&lc=Ugy5P8rR-0b2L3uT9mB4AaABAg 네이버폼 https://naver.me/FnswhRpL 남음(폰)
-- [대기] 마감미확인 대전광역시 대전TV 구독 이벤트 (짠돌이) https://m.cafe.naver.com/ca-fe/web/cafes/14028420/articles/3227264?menuid=1763&boardtype=L
-- [대기] 마감미확인 대이동굴지대 삼척 동굴여행 쇼츠 어워즈 투표 이벤트 (짠돌이) https://m.cafe.naver.com/ca-fe/web/cafes/14028420/articles/3227204?menuid=1763&boardtype=L
+- [진행중] 2026-12-20 대전TV 구독+좋아요+댓글+캡처 완료 네이버폼 https://naver.me/GRD6r69h 남음(폰)
+- [발표대기] 2026-12-21 대이동굴지대 삼척 구독+좋아요+댓글+구글폼 제출 완료
