@@ -12,13 +12,13 @@
 - [대기] 2026-12-20 돌문화공원 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6258028
 - [대기] 2026-12-24 소상공인시장진흥공단 공식 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6261960
 - [발표대기] 2026-12-31 모비템-MOBITEM https://www.youtube.com/watch?v=a1Do_SZvqyA 댓글 https://www.youtube.com/watch?v=a1Do_SZvqyA&lc=UgzQc9I4wG89sc7sMAF4AaABAg
-- [대기] 마감미확인 의정부시 유튜브 만족도 조사 https://www.youtube.com/shorts/MyP60xxoPQw
-- [대기] 마감미확인 한국청소년정책연구원 구독 댓글 https://youtube.com/post/UgkxiH6-fHxbqRq5yBwLlSf0UIoJivU_4fFq
-- [대기] 마감미확인 포스코이앤씨 구독자 댓글 추첨 https://youtu.be/cTHknzBH6Jg
-- [대기] 마감미확인 한화솔루션 레디 응원 댓글 https://youtu.be/oegA1365om4
-- [대기] 마감미확인 찾아가는 양조장 구독 이벤트 https://youtube.com/post/UgkxYXoawdwJTS-TPPwPfIiezoi-yIbVaa7B
+- [진행중] 2026-12-18 의정부시 댓글 완료 https://www.youtube.com/watch?v=MyP60xxoPQw&lc=UgxjtnXzsUOj4KD5M8Z4AaABAg 네이버설문 https://naver.me/xaTj2kfM 남음(폰)
+- [진행중] 2026-12-20 한국청소년정책연구원 구독+댓글+캡처 완료 https://www.youtube.com/watch?v=AOKrrPwb60A&lc=Ugwef1u4wM-9tTjRwQh4AaABAg 네이버폼 https://naver.me/FlBKiX03 남음(폰)
+- [진행중] 2026-12-18 포스코이앤씨 구독정보 공개 설정 결정 필요로 멈춤(설정 변경 안 함)
+- [종료] 2026-12-15 한화솔루션 레디 마감 지남
+- [진행중] 2026-12-18 찾아가는 양조장 구독+캡처+구글폼 첨부 완료, 배송지 주소 항목에서 멈춤(주소 결정 필요)
 - [대기] 마감미확인 대구TV 시민의삶 ep.30 https://youtu.be/I0fDZmVtEY0
-- [대기] 마감미확인 한성자동차 댓글 이벤트 https://youtu.be/aNkwURG6Cvo
-- [대기] 마감미확인 오산시 유튜브 베스트 콘텐츠 어워드 https://youtube.com/post/UgkxqR6QFxBsI4daeS7BVjT4_AQWhON5X0eH
+- [발표대기] 2026-12-18 한성자동차 구독+좋아요+댓글 완료 https://www.youtube.com/watch?v=aNkwURG6Cvo&lc=Ugzdj6uSp9Mk3hx6R_p4AaABAg
+- [진행중] 2026-12-27 오산시 구독+알림+댓글+캡처 완료 https://www.youtube.com/watch?v=o-Jw2Vzmx_M&lc=Ugy5P8rR-0b2L3uT9mB4AaABAg 네이버폼 https://naver.me/FnswhRpL 남음(폰)
 - [대기] 마감미확인 대전광역시 대전TV 구독 이벤트 (짠돌이) https://m.cafe.naver.com/ca-fe/web/cafes/14028420/articles/3227264?menuid=1763&boardtype=L
 - [대기] 마감미확인 대이동굴지대 삼척 동굴여행 쇼츠 어워즈 투표 이벤트 (짠돌이) https://m.cafe.naver.com/ca-fe/web/cafes/14028420/articles/3227204?menuid=1763&boardtype=L
