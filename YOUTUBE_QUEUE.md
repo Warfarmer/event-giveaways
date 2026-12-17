@@ -17,7 +17,7 @@
 - [발표대기] 2026-12-18 포스코이앤씨 구독정보 공개 변경+구독+댓글+구글폼 제출 완료
 - [종료] 2026-12-15 한화솔루션 레디 마감 지남
 - [발표대기] 2026-12-18 찾아가는 양조장 구독+캡처+구글폼 제출 완료
-- [대기] 마감미확인 대구TV 시민의삶 ep.30 https://youtu.be/I0fDZmVtEY0
+- [종료] 2026-12-15 대구TV 시민의삶 ep.30 https://youtu.be/I0fDZmVtEY0 마감 지남(발표 2026-12-17, 확인 Muse 2026-12-17)
 - [발표대기] 2026-12-18 한성자동차 구독+좋아요+댓글 완료 https://www.youtube.com/watch?v=aNkwURG6Cvo&lc=Ugzdj6uSp9Mk3hx6R_p4AaABAg
 - [진행중] 2026-12-27 오산시 구독+알림+댓글+캡처 완료 https://www.youtube.com/watch?v=o-Jw2Vzmx_M&lc=Ugy5P8rR-0b2L3uT9mB4AaABAg 네이버폼 https://naver.me/FnswhRpL 남음(폰)
 - [진행중] 2026-12-20 대전TV 구독+좋아요+댓글+캡처 완료 네이버폼 https://naver.me/GRD6r69h 남음(폰)
