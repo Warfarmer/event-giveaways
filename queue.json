@@ -144,9 +144,9 @@
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "부분: 유튜브 구독·좋아요·댓글 완료, 댓글 캡처 필요. 발표 2026-12-18",
+      "result": "완료 캡처 폼 제출",
       "announce_link": "https://www.youtube.com/watch?v=lX8NEJfffr8"
     },
     {
@@ -227,9 +227,9 @@
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-17",
-      "status": "사용자필요",
+      "status": "발표대기",
       "assignee": "포근이",
-      "result": "부분: 인스타 팔로우+유튜브 구독 완료, 인증 캡처 2개 필요. 발표 2026-12-18",
+      "result": "완료 캡처 폼 제출",
       "announce_link": "https://www.instagram.com/wowjejusi/"
     },
     {
@@ -3065,7 +3065,7 @@
       ],
       "status": "발표대기",
       "assignee": "Muse",
-      "result": "2026-12-15 응모 완료",
+      "result": "완료 캡처 폼 제출",
       "announce_link": "https://yuvent.co.kr/events/cmxho89dr052t01slc8wc7ivg"
     },
     {
