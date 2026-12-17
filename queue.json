@@ -4619,11 +4619,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "우리은행 크리스마스 소원",
@@ -4631,11 +4632,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "한국언론진흥재단 청렴 퀴즈",
@@ -4643,11 +4645,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "국가기후위기대응위원회 스티커",
@@ -4655,11 +4658,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "국립인천해양박물관 우리 곁의 바다",
