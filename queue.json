@@ -4563,11 +4563,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "닥터아토 대상 수상 축하",
@@ -4575,11 +4576,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "헌터코리아 겨울 소원",
@@ -4587,11 +4589,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "매일유업 바리스타 룰스 추천",
@@ -4599,11 +4602,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "천원의 아침밥 다짐",
