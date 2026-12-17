@@ -22,3 +22,14 @@
 - [진행중] 2026-12-27 오산시 구독+알림+댓글+캡처 완료 https://www.youtube.com/watch?v=o-Jw2Vzmx_M&lc=Ugy5P8rR-0b2L3uT9mB4AaABAg 네이버폼 https://naver.me/FnswhRpL 남음(폰)
 - [진행중] 2026-12-20 대전TV 구독+좋아요+댓글+캡처 완료 네이버폼 https://naver.me/GRD6r69h 남음(폰)
 - [발표대기] 2026-12-21 대이동굴지대 삼척 구독+좋아요+댓글+구글폼 제출 완료
+- [진행중] 담당 Muse suto#1 [국립스포츠박물관] 1947년 보스턴, 가슴에 새긴 KOREA+F https://www.suto.co.kr/cpevent/678309 폼 https://form.naver.com/response/JgQN6dOAZbj
+- [진행중] 담당 Muse suto#2 [농수산물 온라인도매시장] 유튜브 만족도 조사 이벤트 https://www.suto.co.kr/cpevent/678282 폼 https://moaform.com/q/x68OTH
+- [진행중] 담당 Muse suto#3 [잡플러스TV] 1일JOB담 EP.05 김인범 기능장+F https://www.suto.co.kr/cpevent/678254 폼 https://naver.me/GlRwARuH
+- [진행중] 담당 Muse suto#4 [오케롯캐] 집박구리 EP.05+F https://www.suto.co.kr/cpevent/678104 폼 https://forms.gle/yj4naYj8PikKmbny5
+- [진행중] 담당 Muse suto#5 [러브마이카 by 불스원] 생각보다 가까운 F1과 대한민국 https://www.suto.co.kr/cpevent/678103 폼 https://forms.gle/2GLukeN8bnYBRqQQ9
+- [진행중] 담당 Muse suto#6 [서울광역자활센터] 2026년 자활사업 홍보영상 4편+F https://www.suto.co.kr/cpevent/678100 폼 https://forms.gle/aasNC5635aw1usp1A
+- [진행중] 담당 Muse suto#8 [동원TV] 세상의 필요에 답하는 사람들 EP.22+F https://www.suto.co.kr/cpevent/678075 폼 https://forms.gle/8GpW5h3hHAWPsjgQA
+- [진행중] 담당 Muse suto#9 [유튜브 대담해] 🎁 [대담해] 구독자 이벤트 🎁 https://www.suto.co.kr/cpevent/678040 폼 https://forms.gle/NP4DG6ho7ymWhSgL8
+- [진행중] 담당 Muse suto#10 [사천TV] 2026 사천에어쇼 하이라이트+F https://www.suto.co.kr/cpevent/677902 폼 https://naver.me/xuFjnaNc
+- [진행중] 담당 Muse suto#11 [포스코DX] [이벤트] 포스코DX의 최고 기술 전문가 DX마스터를 만나다! https://www.suto.co.kr/cpevent/677893 폼 https://naver.me/F3EzCsGn
+- [종료] 담당 Muse suto#7 [미래에셋 스마트머니] 두 친구 EP.3+F 다른 계정 완료·2026-12-15 마감으로 건너뜀
