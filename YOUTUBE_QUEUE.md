@@ -11,7 +11,7 @@
 - [대기] 2026-12-20 청주시 유튜브 댓글 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6258943
 - [대기] 2026-12-20 돌문화공원 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6258028
 - [대기] 2026-12-24 소상공인시장진흥공단 공식 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6261960
-- [대기] 2026-12-31 모비템-MOBITEM https://www.youtube.com/watch?v=a1Do_SzvqyA
+- [발표대기] 2026-12-31 모비템-MOBITEM https://www.youtube.com/watch?v=a1Do_SZvqyA 댓글 https://www.youtube.com/watch?v=a1Do_SZvqyA&lc=UgzQc9I4wG89sc7sMAF4AaABAg
 - [대기] 마감미확인 의정부시 유튜브 만족도 조사 https://www.youtube.com/shorts/MyP60xxoPQw
 - [대기] 마감미확인 한국청소년정책연구원 구독 댓글 https://youtube.com/post/UgkxiH6-fHxbqRq5yBwLlSf0UIoJivU_4fFq
 - [대기] 마감미확인 포스코이앤씨 구독자 댓글 추첨 https://youtu.be/cTHknzBH6Jg
