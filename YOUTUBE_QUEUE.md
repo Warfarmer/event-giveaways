@@ -3,11 +3,11 @@
 - [진행중] 2026-12-15 인구보건복지협회 게시물 https://www.youtube.com/post/UgkxxU04_OCXOEHXW13gLm4NZRq2Yox_ZAZR
 - [진행중] 2026-12-16 KICT 구독자가 뽑은 올해의 영상 https://www.youtube.com/watch?v=luI7FE7NPhM
 - [진행중] 2026-12-18 국토교통부 연말결산 TOP5 https://www.youtube.com/shorts/Q_L8loQmXtc
-- [진행중] 2026-12-18 구례군 올해의 구례 뽑기 https://www.youtube.com/shorts/4RFaKZqZqNY
+- [진행중] 2026-12-18 구례군 구독+댓글 완료 https://www.youtube.com/watch?v=4RFaKZqZqNY&lc=Ugy5LtGxPcSXisC0N154AaABAg 네이버폼 https://naver.me/FOROgDKj 남음(네이버 로그인 환경 차단)
 - [진행중] 2026-12-18 신용보증기금 구독+댓글 완료 https://www.youtube.com/watch?v=Oyv04FXSzgY&lc=Ugy1eC0JJ9nn-akxjgN4AaABAg 네이버폼 https://naver.me/5GcRoF75 남음
 - [발표대기] 2026-12-18 대한민국 대법원 구독+좋아요+댓글+구글폼 제출 완료 https://www.youtube.com/watch?v=JVXEDqgwys8&lc=UgwM0o0M7pQZ1wGV4U94AaABAg
 - [발표대기] 2026-12-18 서울우리소리박물관 새야새야 좋아요+댓글 https://www.youtube.com/watch?v=UHgHqd-UVTU&lc=UgzI-3NLCFTYz3KE8Tp4AaABAg
-- [진행중] 2026-12-20 김해시TV 구독 댓글 이벤트 https://www.youtube.com/watch?v=IQZDM3IYtTE
+- [진행중] 2026-12-20 김해시TV 구독+댓글+캡처 완료 https://www.youtube.com/watch?v=IQZDM3IYtTE&lc=UgxDkqgn66nEiIQOAlx4AaABAg 네이버폼 https://m.site.naver.com/2mLXq 남음
 - [대기] 2026-12-20 청주시 유튜브 댓글 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6258943
 - [대기] 2026-12-20 돌문화공원 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6258028
 - [대기] 2026-12-24 소상공인시장진흥공단 공식 유튜브 구독 이벤트 (월급쟁이) https://cafe.naver.com/onepieceholicplus/6261960
