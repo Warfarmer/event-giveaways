@@ -3904,8 +3904,8 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "사용자필요",
-      "assignee": "",
+      "status": "진행중",
+      "assignee": "Muse",
       "result": "블로그 이웃추가·공감·댓글·폼 남음, 실제 마감 12/20 (12/16 아침 큐 대조)",
       "announce_link": ""
     },
@@ -4186,12 +4186,12 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-20",
-      "status": "사용자필요",
+      "status": "진행중",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이",
+      "assignee": "Muse",
       "result": "구독·댓글 완료, 캡처 폼 보류"
     },
     {
@@ -4270,12 +4270,12 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-20",
-      "status": "사용자필요",
+      "status": "진행중",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이",
+      "assignee": "Muse",
       "result": "구독·댓글 완료, 캡처 폼 보류"
     },
     {
