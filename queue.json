@@ -4675,11 +4675,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "뱅크잇 소소선 연말결산",
@@ -4687,11 +4688,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "락피도 크리스마스",
@@ -4699,11 +4701,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "하림자연실록 퀴즈",
@@ -4711,11 +4714,12 @@
       "form_link": "",
       "platform": "인스타그램",
       "deadline": "",
-      "status": "작업 대기",
+      "status": "진행중",
       "source": "짠돌이카페",
       "entry_types": [
         "인스타그램"
-      ]
+      ],
+      "assignee": "Muse"
     },
     {
       "title": "신한은행 시장에서 발견한 보물",
