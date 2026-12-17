@@ -22,14 +22,14 @@
 - [진행중] 2026-12-27 오산시 구독+알림+댓글+캡처 완료 https://www.youtube.com/watch?v=o-Jw2Vzmx_M&lc=Ugy5P8rR-0b2L3uT9mB4AaABAg 네이버폼 https://naver.me/FnswhRpL 남음(폰)
 - [진행중] 2026-12-20 대전TV 구독+좋아요+댓글+캡처 완료 네이버폼 https://naver.me/GRD6r69h 남음(폰)
 - [발표대기] 2026-12-21 대이동굴지대 삼척 구독+좋아요+댓글+구글폼 제출 완료
-- [진행중] 마감미확인 [국립스포츠박물관] 1947년 보스턴, 가슴에 새긴 KOREA+F Muse suto#1 https://www.suto.co.kr/cpevent/678309 폼 https://form.naver.com/response/JgQN6dOAZbj
-- [진행중] 마감미확인 [농수산물 온라인도매시장] 유튜브 만족도 조사 이벤트 Muse suto#2 https://www.suto.co.kr/cpevent/678282 폼 https://moaform.com/q/x68OTH
-- [진행중] 마감미확인 [잡플러스TV] 1일JOB담 EP.05 김인범 기능장+F Muse suto#3 https://www.suto.co.kr/cpevent/678254 폼 https://naver.me/GlRwARuH
-- [진행중] 마감미확인 [오케롯캐] 집박구리 EP.05+F Muse suto#4 https://www.suto.co.kr/cpevent/678104 폼 https://forms.gle/yj4naYj8PikKmbny5
-- [진행중] 마감미확인 [러브마이카 by 불스원] 생각보다 가까운 F1과 대한민국 Muse suto#5 https://www.suto.co.kr/cpevent/678103 폼 https://forms.gle/2GLukeN8bnYBRqQQ9
-- [진행중] 마감미확인 [서울광역자활센터] 2026년 자활사업 홍보영상 4편+F Muse suto#6 https://www.suto.co.kr/cpevent/678100 폼 https://forms.gle/aasNC5635aw1usp1A
-- [진행중] 마감미확인 [동원TV] 세상의 필요에 답하는 사람들 EP.22+F Muse suto#8 https://www.suto.co.kr/cpevent/678075 폼 https://forms.gle/8GpW5h3hHAWPsjgQA
-- [진행중] 마감미확인 [유튜브 대담해] 🎁 [대담해] 구독자 이벤트 🎁 Muse suto#9 https://www.suto.co.kr/cpevent/678040 폼 https://forms.gle/NP4DG6ho7ymWhSgL8
-- [진행중] 마감미확인 [사천TV] 2026 사천에어쇼 하이라이트+F Muse suto#10 https://www.suto.co.kr/cpevent/677902 폼 https://naver.me/xuFjnaNc
-- [진행중] 마감미확인 [포스코DX] [이벤트] 포스코DX의 최고 기술 전문가 DX마스터를 만나다! Muse suto#11 https://www.suto.co.kr/cpevent/677893 폼 https://naver.me/F3EzCsGn
+- [진행중] 마감미확인 [국립스포츠박물관] 1947년 보스턴, 가슴에 새긴 KOREA+F Muse suto#1 봇체크 전체중단으로 미시작, 네이버폼 https://form.naver.com/response/JgQN6dOAZbj
+- [진행중] 2026-12-23 [농수산물 온라인도매시장] 유튜브 만족도 조사 이벤트 Muse suto#2 구독·댓글 완료 https://www.youtube.com/post/UgkxKUYXzCyCkUyfQkR8nu4qEOrN0F3UGvNN 모아폼 봇체크로 중단·미제출 https://moaform.com/q/x68OTH
+- [진행중] 마감미확인 [잡플러스TV] 1일JOB담 EP.05 김인범 기능장+F Muse suto#3 봇체크 전체중단으로 미시작, 네이버폼 https://naver.me/GlRwARuH
+- [발표대기] 2026-12-22 [오케롯캐] 집박구리 EP.05+F Muse suto#4 댓글 https://www.youtube.com/watch?v=9iuJiEEq73w&lc=UgxF6t6y5k2MoZUqg_x4AaABAg 구글폼 제출 완료
+- [진행중] 2026-12-23 [러브마이카 by 불스원] 생각보다 가까운 F1과 대한민국 Muse suto#5 구독·댓글 완료 https://www.youtube.com/watch?v=vYjDjt-Mx9I 주소·차량유종 필수 항목에서 멈춤, 구글폼 미제출 https://forms.gle/2GLukeN8bnYBRqQQ9
+- [발표대기] 2026-12-28 [서울광역자활센터] 2026년 자활사업 홍보영상 4편+F Muse suto#6 댓글 https://www.youtube.com/watch?v=v97EFCLvy0U 구글폼 제출 완료
+- [발표대기] 2026-12-27 [동원TV] 세상의 필요에 답하는 사람들 EP.22+F Muse suto#8 댓글 https://www.youtube.com/watch?v=DYGghDyXUdA&lc=UgxeA0d0jvM9K2y6m4-14AaABAg 구글폼 제출 완료(캡처 항목 없음)
+- [발표대기] 2026-12-22 [유튜브 대담해] 구독자 이벤트 Muse suto#9 댓글 https://www.youtube.com/watch?v=dGdpRR0M8GQ 구글폼 제출 완료
+- [진행중] 마감미확인 [사천TV] 2026 사천에어쇼 하이라이트+F Muse suto#10 봇체크 전체중단으로 미시작, 네이버폼 https://naver.me/xuFjnaNc
+- [진행중] 마감미확인 [포스코DX] 포스코DX의 최고 기술 전문가 DX마스터를 만나다! Muse suto#11 봇체크 전체중단으로 미시작, 네이버폼 https://naver.me/F3EzCsGn
 - [종료] 2026-12-15 [미래에셋 스마트머니] 두 친구 EP.3+F Muse suto#7 다른 계정 완료로 건너뜀
