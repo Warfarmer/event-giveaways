@@ -2889,7 +2889,7 @@
       "entry_types": [
         "댓글"
       ],
-      "status": "진행중",
+      "status": "사용자필요",
       "assignee": "Muse",
       "result": "멜론 앱 카드 공유 필요",
       "announce_link": "https://www.instagram.com/melon_music/"
@@ -4284,12 +4284,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-23",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "청주시 청주동물원 2026",
@@ -4367,12 +4368,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-21",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "인천광역시의회 환경교통위원회",
@@ -4380,12 +4382,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-21",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "인천광역시의회 도시건설위원회",
@@ -4393,12 +4396,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-21",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "인천광역시의회 산업경제위원회",
@@ -4406,12 +4410,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-21",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "인천광역시의회 문화복지위원회",
@@ -4419,12 +4424,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-21",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "인천광역시의회 행정안전위원회",
@@ -4432,12 +4438,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-21",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "인천광역시의회 의회운영위원회",
@@ -4445,12 +4452,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-21",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "The-K한국교직원공제회 이호선의 쉼표 EP.3",
@@ -4472,12 +4480,13 @@
       "form_link": "",
       "platform": "유튜브",
       "deadline": "2026-12-21",
-      "status": "진행중",
+      "status": "사용자필요",
       "source": "sorrjj",
       "entry_types": [
         "유튜브"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "구독·좋아요 완료 캡처폼 보류"
     },
     {
       "title": "한국마사회 건전ON",
@@ -4513,12 +4522,13 @@
       "form_link": "",
       "platform": "홈페이지",
       "deadline": "2026-12-24",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "robot_338",
       "entry_types": [
         "홈페이지"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "대한민국 펀드대상 혁신ETF 퀴즈",
@@ -4526,12 +4536,13 @@
       "form_link": "",
       "platform": "홈페이지",
       "deadline": "2026-12-20",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "robot_338",
       "entry_types": [
         "홈페이지"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "서점ON 이용자 만족도 조사",
@@ -4539,12 +4550,13 @@
       "form_link": "",
       "platform": "홈페이지",
       "deadline": "2026-12-20",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "robot_338",
       "entry_types": [
         "홈페이지"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "교육부 청년 캠페인",
@@ -4552,12 +4564,13 @@
       "form_link": "",
       "platform": "홈페이지",
       "deadline": "2026-12-27",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "robot_338",
       "entry_types": [
         "홈페이지"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "제출 추정"
     },
     {
       "title": "인천항만공사 SNS 만족도 조사",
@@ -4565,12 +4578,13 @@
       "form_link": "",
       "platform": "홈페이지",
       "deadline": "2026-12-27",
-      "status": "진행중",
+      "status": "발표대기",
       "source": "robot_338",
       "entry_types": [
         "홈페이지"
       ],
-      "assignee": "포근이"
+      "assignee": "포근이",
+      "result": "완료"
     },
     {
       "title": "다봄 팔로우",
