@@ -190,8 +190,9 @@
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-18",
-      "status": "진행중",
-    "assignee": "Muse (이 크롬 프로필)"
+      "status": "사용자필요",
+    "assignee": "Muse (이 크롬 프로필)",
+    "result": "블로그 이웃추가·공감·댓글 완료, 캡처 PDF 생성했으나 폼은 jpg/png만 허용하고 저장 파일을 업로드로 넘길 수 없어 첨부 불가"
     },
     {
       "title": "KCA 글로벌 어린이 삼킴사고 예방 캠페인(투썸커피 증정)
