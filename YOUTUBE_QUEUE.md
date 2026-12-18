@@ -75,3 +75,5 @@
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 32. 국민권익위원회 https://forms.gle/zHdFxKXixj6TedqGA
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 34. 재정경제부 https://forms.gle/J4b3CJTqYxvBPsnJA
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 35. 충주씨 https://forms.gle/vLsYQa3W4eFhM3o29
+
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 24. 한국농어촌공사 산타 초롱이 구독·소원댓글 완료, 댓글 캡처 PDF 대기. 기간 2026.12.15~12.21, 치킨 5명·커피 45명
