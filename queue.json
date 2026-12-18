@@ -207,8 +207,9 @@ D-7
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-18",
-      "status": "진행중",
-      "assignee": "Muse (이 크롬 프로필)"
+      "status": "사용자필요",
+      "assignee": "Muse (이 크롬 프로필)",
+      "result": "소셜미디어 공유 링크·캡처 첨부가 필수라 캡처 첨부 불가"
     },
     {
       "title": "[오토인사이드] 2,000만 원대 중고 G80 vs K9",
