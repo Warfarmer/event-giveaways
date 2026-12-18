@@ -33,3 +33,15 @@
 - [진행중] 마감미확인 [사천TV] 2026 사천에어쇼 하이라이트+F Muse suto#10 봇체크 전체중단으로 미시작, 네이버폼 https://naver.me/xuFjnaNc
 - [진행중] 마감미확인 [포스코DX] 포스코DX의 최고 기술 전문가 DX마스터를 만나다! Muse suto#11 봇체크 전체중단으로 미시작, 네이버폼 https://naver.me/F3EzCsGn
 - [종료] 2026-12-15 [미래에셋 스마트머니] 두 친구 EP.3+F Muse suto#7 다른 계정 완료로 건너뜀
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 1. [iM금융그룹] [iM타운] 돈 be afraid EP.1 댓글 이벤트 https://forms.gle/EcBQqtQN4tneDfT98
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 2. [한림대학교의료원] 한림 겨울 건강주의보 OX 퀴즈 이벤트 https://naver.me/GcAu0yrC
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 3. [어디서든 잘 지냄] 더 감로 성수점 오픈 기념 무료 숙박권 이벤트 https://forms.gle/JvpTTVc1HXS4EFga9
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 4. [크리에이터미디어 콤플렉스] Spotlight 댓글 이벤트 https://forms.gle/LCrTSiosxfHo3Ko86
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 5. [넥센타이어] 이상적 토크 3화 https://forms.gle/EmyMN7LWo5hNUWmk6
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 6. [위닉스] 위닉스 쇼츠 댓글 이벤트 https://forms.gle/2kTiggnVS1w9o48V8
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 7. [NH농협상호금융] NH지갑참견 댓글 이벤트 https://form.naver.com/response/8VClRmbZ1iy
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 8. [청도군] 청도:객 응원 댓글 이벤트 https://forms.gle/mXucRPVvHopvA2468
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 9. [갓경규] 이음쌍화 연말 댓글 이벤트 https://forms.gle/SpM8o4CDQGFhDxJo7
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 10. [한국자산관리공사 캠코TV] 주문하신 김장김치 100통 https://naver.me/5o03NKXa
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 11. [경기도청] 경기 온잇 마켓 방문 인증 https://forms.gle/nG78Bu6Rc2xh8UyK8
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 18. [성평등가족부] EP.1 드라마 로스쿨편 https://docs.google.com/forms/d/e/1FAIpQLSeY6knqpLZpU9etGJZSWJ5S1anHWNUAcJa7Z3ayP94z6VKK7A/viewform
