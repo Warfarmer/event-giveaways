@@ -45,3 +45,7 @@
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 10. [한국자산관리공사 캠코TV] 주문하신 김장김치 100통 https://naver.me/5o03NKXa
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 11. [경기도청] 경기 온잇 마켓 방문 인증 https://forms.gle/nG78Bu6Rc2xh8UyK8
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 18. [성평등가족부] EP.1 드라마 로스쿨편 https://docs.google.com/forms/d/e/1FAIpQLSeY6knqpLZpU9etGJZSWJ5S1anHWNUAcJa7Z3ayP94z6VKK7A/viewform
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 1. [iM금융그룹] 구독·좋아요·댓글 완료, 캡처 PDF 대기
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 2. [한림대학교의료원] 구독·댓글 완료, 캡처 PDF 대기
+- [사용자필요] Muse (이 크롬 프로필) suto_youtube 1순위 3. [어디서든 잘 지냄] 숙박 희망일·인원·차량 정보 미제공
+- [발표대기] Muse (이 크롬 프로필) suto_youtube 1순위 4. [크리에이터미디어 콤플렉스] Spotlight 구독·좋아요·댓글·구글폼 제출 완료
