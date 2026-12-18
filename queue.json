@@ -316,7 +316,8 @@ D-7
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-18",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse (이 크롬 프로필)"
     },
     {
       "title": "[AT] 내 최애 국산밀을 골라줘! 팔로우&인증 이벤트",
