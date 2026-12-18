@@ -23,7 +23,7 @@
 - [진행중] 2026-12-20 대전TV 구독+좋아요+댓글+캡처 완료 네이버폼 https://naver.me/GRD6r69h 남음(폰)
 - [발표대기] 2026-12-21 대이동굴지대 삼척 구독+좋아요+댓글+구글폼 제출 완료
 - [진행중] 마감미확인 [국립스포츠박물관] 1947년 보스턴, 가슴에 새긴 KOREA+F Muse suto#1 봇체크 전체중단으로 미시작, 네이버폼 https://form.naver.com/response/JgQN6dOAZbj
-- [진행중] 2026-12-23 [농수산물 온라인도매시장] 유튜브 만족도 조사 이벤트 Muse suto#2 구독·댓글 완료 https://www.youtube.com/post/UgkxKUYXzCyCkUyfQkR8nu4qEOrN0F3UGvNN 모아폼 봇체크로 중단·미제출 https://moaform.com/q/x68OTH
+- [진행중] 2026-12-23 [농수산물 온라인도매시장] 유튜브 만족도 조사 이벤트 Muse suto#2 구독·댓글 완료 https://www.youtube.com/post/UgkxKUYXzCyCkUyfQkR8nu4qEOrN0F3UGvNN 모아폼 AI 대리작성 금지 안내로 사용자 직접 제출 필요 https://moaform.com/q/x68OTH
 - [진행중] 마감미확인 [잡플러스TV] 1일JOB담 EP.05 김인범 기능장+F Muse suto#3 봇체크 전체중단으로 미시작, 네이버폼 https://naver.me/GlRwARuH
 - [발표대기] 2026-12-22 [오케롯캐] 집박구리 EP.05+F Muse suto#4 댓글 https://www.youtube.com/watch?v=9iuJiEEq73w&lc=UgxF6t6y5k2MoZUqg_x4AaABAg 구글폼 제출 완료
 - [진행중] 2026-12-23 [러브마이카 by 불스원] 생각보다 가까운 F1과 대한민국 Muse suto#5 구독·댓글 완료 https://www.youtube.com/watch?v=vYjDjt-Mx9I 주소·차량유종 필수 항목에서 멈춤, 구글폼 미제출 https://forms.gle/2GLukeN8bnYBRqQQ9
