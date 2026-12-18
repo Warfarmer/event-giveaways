@@ -129,7 +129,8 @@
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-18",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse (이 크롬 프로필)"
     },
     {
       "title": "[서울시의회] 2026, 셀프 연말 시상식+F",
