@@ -90,3 +90,20 @@
 - [발표대기] Muse (이 크롬 프로필) suto_youtube 1순위 29. NRC TV 구독·댓글 캡처 첨부 네이버폼 제출 완료 - 답변이 제출되었습니다. 당첨자 20명(네이버페이 5천원), 기간 2026.12.15~12.27, 발표 12.28
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 30. 잡플러스TV 이과장 하이푸드텍 구독·좋아요·댓글 완료, 댓글 캡처 PDF 대기. 당첨자 100명(네이버페이 5천원), 기간 2026.12.15~12.21, 발표 12.22
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 31. 남다르게구석구석 대구 남구청 웹드라마 시즌2 4편 구독·좋아요·댓글 완료, 시청·댓글 캡처 PDF 대기. 당첨자 50명(커피 5천원), 기간 2026.12.15~12.21, 발표 12.22
+- [발표대기] Muse (이 크롬 프로필) suto_youtube 1순위 30. 잡플러스TV 댓글 캡처 첨부 네이버폼 제출 완료 - 답변이 제출되었습니다. 당첨자 정정 10명(배민 1만원), 기간 ~2026.12.22, 발표 12.24
+- [발표대기] Muse (이 크롬 프로필) suto_youtube 1순위 31. 남다르게구석구석 시청·댓글 캡처 첨부 구글폼 제출 완료 - 응답이 기록되었습니다. 당첨자 정정 21명, 기간 2026.12.15~12.21, 발표 12.23
+- [발표대기] Muse (이 크롬 프로필) suto_youtube 1순위 32. 국민권익위원회 110 로고송 원픽 2번 댓글·구독·좋아요·구글폼 제출 완료 - 응답이 기록되었습니다. 당첨자 110명(유튜브 60명), 기간 2026.12.15~12.21, 발표 12.23
+- [종료] Muse (이 크롬 프로필) suto_youtube 1순위 34. 재정경제부 폼 마감 - 응답을 더 이상 받지 않습니다
+- [사용자필요] Muse (이 크롬 프로필) suto_youtube 1순위 35. 충주씨 당첨자 4명, 주문번호 필수라 사용자 정보 필요
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 36. 사랑의달팽이 https://forms.gle/HNZ51Q2LUNkxLxhh8
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 37. 농정원 https://naver.me/FDcrnCva
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 38. KERI https://naver.me/xD8aMo4j
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 39. 이천시 https://naver.me/IDk73btZ
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 40. BeFM Kids https://forms.gle/8uGZ5ZA76vTTFja3A
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 41. 용인시 조아용TV https://naver.me/5c8c8ylR
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 42. 금천구청 https://naver.me/FCZmAKiy
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 43. 오케롯캐 부탁캐요 https://forms.gle/d5jjQCiQqmrXoo9K6
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 44. 한국환경연구원 https://naver.me/GIIkDY6F
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 45. 코레일TV https://naver.me/5ulp9ZHl
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 46. 청주시의회 https://naver.me/GQGbNYnM
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 47. 한화생명 https://naver.me/xdMSfNNn
