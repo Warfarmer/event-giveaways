@@ -292,7 +292,8 @@ D-7
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-18",
-      "status": "작업 대기"
+      "status": "진행중",
+      "assignee": "Muse (이 크롬 프로필)"
     },
     {
       "title": "[중앙취업지원센터] 직업계고 어디까지 알고 있니? 퀴즈+F",
