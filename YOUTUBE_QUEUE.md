@@ -60,3 +60,18 @@
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 8. [청도군] 청도:객 구독·좋아요·응원댓글 완료, 구독 캡처 PDF 대기. 기간 2026.12.16~12.28, 청도사랑상품권 1만원 30명
 - [발표대기] Muse (이 크롬 프로필) suto_youtube 1순위 9. [갓경규] 이음쌍화 연말 댓글·구글폼 제출 완료 - 응답이 기록되었습니다. 기간 2026.12.17~12.24, 이음쌍화 30명
 - [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 10. [한국자산관리공사 캠코TV] 구독·좋아요·댓글 완료, 구독·댓글 캡처 PDF 대기. 기간 2026.12.18~12.25, 치킨 20명·커피 80명
+- [발표대기] Muse (이 크롬 프로필) suto_youtube 1순위 8. [청도군] 구독 캡처 첨부 구글폼 제출 완료 - 응답이 기록되었습니다. 정정 기간 2026.12.17~12.30, 도미노피자·메가커피, 발표 12.31
+- [발표대기] Muse (이 크롬 프로필) suto_youtube 1순위 10. [한국자산관리공사 캠코TV] 구독·댓글 캡처 첨부 네이버폼 제출 완료 - 답변이 제출되었습니다. 이벤트에 참여해 주셔서 감사합니다.
+- [사용자필요] Muse (이 크롬 프로필) suto_youtube 1순위 11. [경기도청] 경기 온잇 마켓 현장 방문 인증샷 필수
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 18. [성평등가족부] 레드신 EP.1 구독·좋아요·정답 댓글 완료, 구독·댓글 캡처 PDF 대기. 기간 2026.12.17~12.24, 커피 30명
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 24. 한국농어촌공사 https://forms.gle/3YuRx9JTVMeKDmu18
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 25. 신협중앙회 https://forms.gle/kFjCi3ZTLqkuGzFL6
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 26. 영티처 https://forms.gle/BdZsQVqYQDdAZ7147
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 27. 스마트 타이거 https://form.naver.com/response/KIaYmrGf8Yc
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 28. 한국산업단지공단 https://forms.gle/6CrmosfhMYQo7J166
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 29. NRC TV https://naver.me/F2LzO79X
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 30. 잡플러스TV 이과장 https://naver.me/G1pYQ8mI
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 31. 남다르게구석구석 https://forms.gle/azohyYeLz6HGrgUF9
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 32. 국민권익위원회 https://forms.gle/zHdFxKXixj6TedqGA
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 34. 재정경제부 https://forms.gle/J4b3CJTqYxvBPsnJA
+- [진행중] Muse (이 크롬 프로필) suto_youtube 1순위 35. 충주씨 https://forms.gle/vLsYQa3W4eFhM3o29
