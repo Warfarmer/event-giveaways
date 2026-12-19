@@ -77,3 +77,5 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - [발표대기] Muse (이 크롬 프로필) 20261219 108 교보증권 IT잘보영8화 실제마감 2026-12-23 발표 2026-12-24 교보문고 기프트카드3명 구독좋아요댓글완료 https://www.youtube.com/watch?v=vpCKbJ8eudQ
 - [발표대기] Muse (이 크롬 프로필) 20261219 109 배민쪽집게Ep6 실제마감 2026-12-25 발표 대댓글개별공지 커피1만원10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=juWgYEt90z8
 - [진행완료] Muse (이 크롬 프로필) 20261219 유튜브_전용 85~109 배치 완료
+
+- [진행중] Muse (이 크롬 프로필) 20261219 유튜브_전용 110~134 선점
