@@ -49,3 +49,7 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - [원본미발견] Muse (이 크롬 프로필) 20261219 86 당첨됐는데 몰라서 못 받은 경품 제목검색 원본 미발견
 - [사용자필요] Muse (이 크롬 프로필) 20261219 87 금영노래방 141번 실제마감 2026-12-21 15:00 발표/경품 미기재 정답댓글+구글폼 수령정보 필요 https://www.youtube.com/shorts/Pd5Z2lMok9Y
 - [발표대기] Muse (이 크롬 프로필) 20261219 88 상미당스튜디오 빵굿어택4화 실제마감 2026-12-27 발표 2026-12-30 파리바게뜨1만원10명 배스킨라빈스1만원10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=jWIKh6NV-aI
+
+- [발표대기] Muse (이 크롬 프로필) 20261219 89 KT&G 케바케미EP2 실제마감 2026-12-25 발표 2027-01-05 파리바게뜨 원터메리베리롤케익10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=8qIEc_9Td8Q
+- [발표대기] Muse (이 크롬 프로필) 20261219 90 LIFEPLUS 라플위클리S6ep39 실제마감 2026-12-27 발표 2026-12-28 어벤져스굿즈9명 구독좋아요타임코드댓글완료 https://www.youtube.com/watch?v=pXRmTGUTEMU
+- [발표대기] Muse (이 크롬 프로필) 20261219 91 경남TV 미션홍보해봐서블EP12 실제마감 2026-12-27 발표 2026-12-30 고성홍가리비2kg50명 구독좋아요댓글완료 https://www.youtube.com/watch?v=wiLboxqhc0Q
