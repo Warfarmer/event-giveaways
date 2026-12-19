@@ -57,3 +57,7 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - [발표대기] Muse (이 크롬 프로필) 20261219 92 영림 3연동중문 실제마감 2026-12-28 발표 2026-12-29 배스킨라빈스 버라이어티팩8명 구독좋아요댓글완료 https://www.youtube.com/watch?v=77ctT7ilILA
 - [사용자필요] Muse (이 크롬 프로필) 20261219 93 기본사회위원회 돌봄편 실제마감 2026-12-25 발표 종료후1주이내 메가커피50명 구독좋아요댓글완료 네이버폼 제출필요 https://www.youtube.com/watch?v=nrnXTyqks24
 - [발표대기] Muse (이 크롬 프로필) 20261219 94 강원랜드 사랑도베팅EP2 실제마감 2026-12-31 발표 2027-01-06 롯데리아1만원5명 구독좋아요예측댓글완료 https://www.youtube.com/watch?v=C7ygVlndDYY
+
+- [발표대기] Muse (이 크롬 프로필) 20261219 95 LG유플러스 실제마감 2026-12-24 발표 2027-01-07 아웃백커플세트2명 뚜레쥬르1만원5명 던킨도너츠30명 구독좋아요댓글완료 https://www.youtube.com/watch?v=dJ-O61uLyow
+- [발표대기] Muse (이 크롬 프로필) 20261219 96 화성특례시 화성마실2화 실제마감 2026-12-23 발표 2026-12-25 배스킨라빈스파인트30명 구독좋아요게시물댓글완료 https://www.youtube.com/post/UgkxydGxQsgWDhrSaAdKsLI-dQaY2-WEJwWh
+- [원본미발견] Muse (이 크롬 프로필) 20261219 97 포포즈 겨울댓글기부 제목검색 원본 미발견
