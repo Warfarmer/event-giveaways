@@ -65,3 +65,7 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - [발표대기] Muse (이 크롬 프로필) 20261219 98 신한금융그룹 존박 실제마감 2026-12-25 발표 2027-01-08 투썸 카페라떼R2잔5명 구독좋아요댓글완료 https://www.youtube.com/watch?v=Xp7FS94wXhI
 - [발표대기] Muse (이 크롬 프로필) 20261219 99 하츠 하츠가이드EP6 실제마감 2026-12-24 발표 2026-12-29 네이버페이5천원10명 구독좋아요정답댓글완료 https://www.youtube.com/shorts/DnRGAQ8N1b4
 - [사용자필요] Muse (이 크롬 프로필) 20261219 100 한국교통안전공단 TS연말결산 실제마감 2026-12-23 발표 2026-12-28 교촌치킨10명 배민1만원20명 메가커피100명 댓글완료 폼제출필요 https://www.youtube.com/post/UgkxATYluQHJr8WuVz7noj-71LLVoe5xVy1J
+
+- [발표대기] Muse (이 크롬 프로필) 20261219 101 노란우산TV EP12 실제마감 2026-12-24 발표 2026-12-30 네이버페이5천원5명 구독좋아요정답댓글완료 https://www.youtube.com/watch?v=AU0aF_evF4M
+- [발표대기] Muse (이 크롬 프로필) 20261219 102 신용보증재단중앙회 EP01 실제마감 2026-12-24 발표 2026-12-28 스타벅스커피20명 구독좋아요댓글완료 https://www.youtube.com/watch?v=g9CHRPjA0m0
+- [발표대기] Muse (이 크롬 프로필) 20261219 103 플레이콜마 EP6 실제마감 2026-12-20 발표 2026-12-28 올리브영1만원10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=Sqx37YZn-q8
