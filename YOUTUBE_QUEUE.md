@@ -86,3 +86,8 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - [사용자필요] Muse (이 크롬 프로필) 20261219 110 LS ELECTRIC BeyondX EP02 실제마감 2026-12-29 발표 2026-12-30 네이버페이1만원40명 구독좋아요댓글완료 폼인증샷업로드필요 https://www.youtube.com/watch?v=yc1dJMMn3Kk
 - [발표대기] Muse (이 크롬 프로필) 20261219 111 세사패TV 월간세사취EP4 실제마감 2026-12-27 발표 2026-12-28 투썸커피20명 구독좋아요댓글완료 https://www.youtube.com/watch?v=I52nc4H9r3o
 - [발표대기] Muse (이 크롬 프로필) 20261219 112 양주별산 선셋파티 실제마감 2026-12-22 발표미기재 투썸커피10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=Np2ySupOz2M
+- 113 [현대해상] 안녕, 내모험 EP.10 | 상태: 발표대기 | 마감: 2026-12-23 | 발표: 2026-12-24 | 경품: 투썸 생딸기듬뿍 우유생크림 5명 | 원본: https://www.youtube.com/watch?v=UMKMzEzui5E | 담당: Muse (이 크롬 프로필) | 구독·좋아요·댓글 완료
+- 114 [동화자연마루] 호스텔에 이런 공간이? | 상태: 발표대기 | 마감: 2026-12-24 | 발표: 2026-12-31 | 경품: 네이버페이 1만원 5명 | 원본: https://www.youtube.com/watch?v=IlgVFZRHW0w | 담당: Muse (이 크롬 프로필) | 구독·좋아요·정답 댓글 완료
+- 115 [대한민국역사박물관] 어서와 박물관은 처음이지? | 상태: 발표대기 | 마감: 2026-12-27 | 발표: 2026-12-28 | 경품: 편의점 상품권 5천원 10명 | 원본: https://www.youtube.com/watch?v=FT0D-_7UeeI | 담당: Muse (이 크롬 프로필) | 구독·좋아요·댓글 완료
+- 116 [소비요정의 도시탐구] 신세계면세점 X 소비요정 | 상태: 발표대기 | 마감: 2026-12-23 | 발표: 원본 미기재 | 경품: 이삭토스트 소스/잼 관련 5명, 종이향수 5명 | 원본: https://www.youtube.com/watch?v=95VJ4Sd9HpM | 담당: Muse (이 크롬 프로필) | 구독·좋아요·댓글 완료
+- 117 [오늘의집] 누워서침대속으로 ep.08 | 상태: 발표대기 | 마감: 2026-12-23 | 발표: 2026-12-24 09:00 | 경품: 지누스 컨투어필로우 메모리폼베개(1+1) 5명 | 원본: https://www.youtube.com/watch?v=BQkj3TpK5Dw | 담당: Muse (이 크롬 프로필) | 구독·좋아요·댓글 완료
