@@ -53,3 +53,7 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - [발표대기] Muse (이 크롬 프로필) 20261219 89 KT&G 케바케미EP2 실제마감 2026-12-25 발표 2027-01-05 파리바게뜨 원터메리베리롤케익10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=8qIEc_9Td8Q
 - [발표대기] Muse (이 크롬 프로필) 20261219 90 LIFEPLUS 라플위클리S6ep39 실제마감 2026-12-27 발표 2026-12-28 어벤져스굿즈9명 구독좋아요타임코드댓글완료 https://www.youtube.com/watch?v=pXRmTGUTEMU
 - [발표대기] Muse (이 크롬 프로필) 20261219 91 경남TV 미션홍보해봐서블EP12 실제마감 2026-12-27 발표 2026-12-30 고성홍가리비2kg50명 구독좋아요댓글완료 https://www.youtube.com/watch?v=wiLboxqhc0Q
+
+- [발표대기] Muse (이 크롬 프로필) 20261219 92 영림 3연동중문 실제마감 2026-12-28 발표 2026-12-29 배스킨라빈스 버라이어티팩8명 구독좋아요댓글완료 https://www.youtube.com/watch?v=77ctT7ilILA
+- [사용자필요] Muse (이 크롬 프로필) 20261219 93 기본사회위원회 돌봄편 실제마감 2026-12-25 발표 종료후1주이내 메가커피50명 구독좋아요댓글완료 네이버폼 제출필요 https://www.youtube.com/watch?v=nrnXTyqks24
+- [발표대기] Muse (이 크롬 프로필) 20261219 94 강원랜드 사랑도베팅EP2 실제마감 2026-12-31 발표 2027-01-06 롯데리아1만원5명 구독좋아요예측댓글완료 https://www.youtube.com/watch?v=C7ygVlndDYY
