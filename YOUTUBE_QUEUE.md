@@ -61,3 +61,7 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - [발표대기] Muse (이 크롬 프로필) 20261219 95 LG유플러스 실제마감 2026-12-24 발표 2027-01-07 아웃백커플세트2명 뚜레쥬르1만원5명 던킨도너츠30명 구독좋아요댓글완료 https://www.youtube.com/watch?v=dJ-O61uLyow
 - [발표대기] Muse (이 크롬 프로필) 20261219 96 화성특례시 화성마실2화 실제마감 2026-12-23 발표 2026-12-25 배스킨라빈스파인트30명 구독좋아요게시물댓글완료 https://www.youtube.com/post/UgkxydGxQsgWDhrSaAdKsLI-dQaY2-WEJwWh
 - [원본미발견] Muse (이 크롬 프로필) 20261219 97 포포즈 겨울댓글기부 제목검색 원본 미발견
+
+- [발표대기] Muse (이 크롬 프로필) 20261219 98 신한금융그룹 존박 실제마감 2026-12-25 발표 2027-01-08 투썸 카페라떼R2잔5명 구독좋아요댓글완료 https://www.youtube.com/watch?v=Xp7FS94wXhI
+- [발표대기] Muse (이 크롬 프로필) 20261219 99 하츠 하츠가이드EP6 실제마감 2026-12-24 발표 2026-12-29 네이버페이5천원10명 구독좋아요정답댓글완료 https://www.youtube.com/shorts/DnRGAQ8N1b4
+- [사용자필요] Muse (이 크롬 프로필) 20261219 100 한국교통안전공단 TS연말결산 실제마감 2026-12-23 발표 2026-12-28 교촌치킨10명 배민1만원20명 메가커피100명 댓글완료 폼제출필요 https://www.youtube.com/post/UgkxATYluQHJr8WuVz7noj-71LLVoe5xVy1J
