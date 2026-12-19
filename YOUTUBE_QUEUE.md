@@ -79,3 +79,10 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - [진행완료] Muse (이 크롬 프로필) 20261219 유튜브_전용 85~109 배치 완료
 
 - [진행중] Muse (이 크롬 프로필) 20261219 유튜브_전용 110~134 선점
+
+- [제출완료] Muse (이 크롬 프로필) 20261219 87 금영노래방141번 실제마감 2026-12-21 15:00 정답댓글+폼제출완료 https://www.youtube.com/watch?v=vBoeI_R9-lI
+- [사용자필요] Muse (이 크롬 프로필) 20261219 93 기본사회위원회 폼에 구독인증샷 업로드 필수라 미제출 https://www.youtube.com/watch?v=nrnXTyqks24
+- [사용자필요] Muse (이 크롬 프로필) 20261219 100 한국교통안전공단 폼에 구독인증샷 업로드 필수라 미제출 https://www.youtube.com/post/UgkxATYluQHJr8WuVz7noj-71LLVoe5xVy1J
+- [사용자필요] Muse (이 크롬 프로필) 20261219 110 LS ELECTRIC BeyondX EP02 실제마감 2026-12-29 발표 2026-12-30 네이버페이1만원40명 구독좋아요댓글완료 폼인증샷업로드필요 https://www.youtube.com/watch?v=yc1dJMMn3Kk
+- [발표대기] Muse (이 크롬 프로필) 20261219 111 세사패TV 월간세사취EP4 실제마감 2026-12-27 발표 2026-12-28 투썸커피20명 구독좋아요댓글완료 https://www.youtube.com/watch?v=I52nc4H9r3o
+- [발표대기] Muse (이 크롬 프로필) 20261219 112 양주별산 선셋파티 실제마감 2026-12-22 발표미기재 투썸커피10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=Np2ySupOz2M
