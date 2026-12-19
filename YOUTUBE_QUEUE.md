@@ -69,3 +69,11 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - [발표대기] Muse (이 크롬 프로필) 20261219 101 노란우산TV EP12 실제마감 2026-12-24 발표 2026-12-30 네이버페이5천원5명 구독좋아요정답댓글완료 https://www.youtube.com/watch?v=AU0aF_evF4M
 - [발표대기] Muse (이 크롬 프로필) 20261219 102 신용보증재단중앙회 EP01 실제마감 2026-12-24 발표 2026-12-28 스타벅스커피20명 구독좋아요댓글완료 https://www.youtube.com/watch?v=g9CHRPjA0m0
 - [발표대기] Muse (이 크롬 프로필) 20261219 103 플레이콜마 EP6 실제마감 2026-12-20 발표 2026-12-28 올리브영1만원10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=Sqx37YZn-q8
+
+- [발표대기] Muse (이 크롬 프로필) 20261219 104 K-water 크리스마스소원 실제마감 2026-12-25 발표 2026-12-30 크리스피크림도넛10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=OgV2gxXAPQc
+- [원본미발견] Muse (이 크롬 프로필) 20261219 105 더복력 친구추가 제목검색 유튜브원본 미발견
+- [발표대기] Muse (이 크롬 프로필) 20261219 106 한독모터스 카캐스트Ep6 실제마감 2026-12-25 발표 2026-12-30 GS칼텍스1만원5명 구독좋아요정답댓글완료 https://www.youtube.com/watch?v=-AWZ1Cj4pms
+- [발표대기/기존참여] Muse (이 크롬 프로필) 20261219 107 IBK탐구생활15탄 실제마감 2026-12-27 발표 2026-12-31 배민1만원5명 기존댓글확인 구독완료 https://www.youtube.com/shorts/mC5USoRnsuw
+- [발표대기] Muse (이 크롬 프로필) 20261219 108 교보증권 IT잘보영8화 실제마감 2026-12-23 발표 2026-12-24 교보문고 기프트카드3명 구독좋아요댓글완료 https://www.youtube.com/watch?v=vpCKbJ8eudQ
+- [발표대기] Muse (이 크롬 프로필) 20261219 109 배민쪽집게Ep6 실제마감 2026-12-25 발표 대댓글개별공지 커피1만원10명 구독좋아요댓글완료 https://www.youtube.com/watch?v=juWgYEt90z8
+- [진행완료] Muse (이 크롬 프로필) 20261219 유튜브_전용 85~109 배치 완료
