@@ -4,3 +4,7 @@ IyDsnKDtipzruIwg7KCE7JqpIOuMgOq4sCDrqqnroZ0gKOyEnOu4jOqzhOygleyaqSkKCi0gW+ynhO2W
 - [진행중] Muse (이 크롬 프로필) 20261219 유튜브_전용 1순위 2. [KITECH] 한국생산기술연구원 유튜브 만족도 조사 https://forms.gle/Hxbya69iWk4vkE3L8
 - [진행중] Muse (이 크롬 프로필) 20261219 유튜브_전용 1순위 3. [잡플러스TV] 일취월JOB 프롬프트 EP.04 조학래 https://naver.me/5t7qyrhq
 - [진행중] Muse (이 크롬 프로필) 20261219 유튜브_전용 1순위 4. [한국건설기술연구원KICT] 5편 원룸이 거실에서 침실로 변신한다고?! https://naver.me/xCjSjJaJ
+- [사용자필요] Muse (이 크롬 프로필) 20261219 1. 박세리의 속사정 댓글 이벤트: 구독·좋아요·댓글 완료, 폼 주소 필수라 미제출(캡처 메인 보관) 마감 2026-12-24 https://naver.me/xm0X00sM
+- [발표대기] Muse (이 크롬 프로필) 20261219 2. KITECH 유튜브 만족도조사: 구독·좋아요·댓글+폼 제출 완료 마감 2026-12-23 https://forms.gle/Hxbya69iWk4vkE3L8
+- [종료] Muse (이 크롬 프로필) 20261219 3. 잡플러스TV 일취월JOB 프롬프트 EP.04 조학래: 폼 종료 확인 https://naver.me/5t7qyrhq
+- [발표대기] Muse (이 크롬 프로필) 20261219 4. KICT NEXT Level 시즌2 5편 퀴즈: 구독·좋아요·정답댓글+폼 제출 완료 마감 2026-12-25 발표 2026-12-28 https://naver.me/xCjSjJaJ
