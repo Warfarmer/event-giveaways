@@ -244,3 +244,31 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - 157 멘토스 취트키 자소서 폐지 | 원본 영상 확인, 이벤트 안내 미확인, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=zK03DvRCsJM
 - 158 대구누수연구소 2027 달력 | 마감 12-31, 발표 마감 후 개별연락, 달력20, 주소 필수 폼, 사용자필요 https://www.youtube.com/post/UgkxKibjtf-mXcaYE5F77wpYAdeHifdAdu_X
 - 159 CU 미미의 미미 애칭 | 마감 12-20, 발표 12-28, CU 모바일상품권1만5, 발표대기 https://www.youtube.com/watch?v=bsaHRGsH73c
+## 유튜브 160~184 및 139·146 후속 (2026-12-20, 담당 Muse (이 크롬 프로필))
+- 139 서울창업허브 유튜브 만족도 | 마감 12-30, 발표 2027-01 중순, 치킨10·커피50, 설문 작성 완료·구독 인증샷 PDF 보고, 인증샷 첨부 필요 사용자필요
+- 146 광명시 돔구장 유치 응원 | 마감 12-25, 발표 12-30, 치킨20·아이스크림100, 캡처 첨부 폼 제출 확인, 발표대기
+- 160 한국농수산식품유통공사 영상 퀴즈 | 마감 12-28, 발송 12-29~31, 뚜레쥬르1만200, 정답 댓글·폼 작성·구독 인증 PDF 보고, 인증샷 필요 사용자필요 https://www.youtube.com/watch?v=hHbvzJpoM2E
+- 161 CH.이노엔 크리스마스 플레이리스트 | 마감 12-20, 발표 12-28, 올리브영5천10, 발표대기 https://www.youtube.com/watch?v=zTSm43b7X18
+- 162 콜마그룹 일생활 균형 우수기업 | 마감 12-21, 발표 12-22, 올리브영5천10, 퀴즈 댓글, 발표대기 https://www.youtube.com/watch?v=c5AZGR_sVMI
+- 163 한국콜마 스페셜K | 마감 12-21, 발표 12-22, 올리브영5천10, 발표대기 https://www.youtube.com/watch?v=HBPR0LIB99E
+- 164 CU 겹겹이 초코찹쌀떡 맛 평가 | 마감 12-20, 발표 12-28, 사인 만화책1·CU5천10, 구매·시식 필요 사용자필요 https://www.youtube.com/post/Ugkx5UFbWQOxpRvc_mbaqlE6wphzI0sIA7q_
+- 165 서울시 외국인 기관사 | 마감 12-21, 발표 12-28, 투썸 커피1만10, 발표대기 https://www.youtube.com/watch?v=24VBjIZeWeY
+- 166 농협택배 재밌네 | 마감 12-21, 발표 12-28, 버즈3·에어프라이어4·스피커5·믹서기8, 발표대기 https://www.youtube.com/watch?v=AD2pybCaeC0
+- 167 신한금융그룹 장나라 25년 뒤 | 마감 12-21, 발표 2027-01-04, 투썸1만5, 발표대기 https://www.youtube.com/watch?v=3E1-4783ggU
+- 168 하이포크 초성퀴즈 | 마감 12-31, 발표 2027-01-04, 하이포크 세트50, 정답 댓글, 발표대기 https://www.youtube.com/watch?v=hjUEiVhv36I
+- 169 월드비전 박은영 셰프 | 이벤트 안내 미확인, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=ffyx99fmzTI
+- 170 국가평생교육진흥원 모범생 37회 | 마감 12-27, 발표 12-28, 커피5, 댓글·폼 제출 확인, 발표대기 https://www.youtube.com/watch?v=Q8SKHjbTd5U
+- 171 IBK기업은행 은센이 과몰입 퀴즈 EP.11 | 마감 12-20, 발표 12-21, 메가커피 세트3, 발표대기 https://www.youtube.com/watch?v=e6W2CqXWRkw
+- 172 마사회TV 우리끼리 얘긴데 2화 | 이벤트 안내 미확인, 구독·좋아요·감상평 완료 https://www.youtube.com/watch?v=d1yPGuxlvjg
+- 173 기후에너지환경부 빛으로 그리는 2027년 예산 | 이벤트 안내 미확인, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=eV9DCT46RFw
+- 174 용인시 청년e랑 수요조사 | 이벤트 마감 12-20, 발표 12-21, 올리브영1만99, 연령 선택지 없음·인증 캡처 필요 사용자필요 https://youth.yongin.go.kr/web/main/survey/24/new?target=2&cp=1&pageSize=15&applyFlagYn=1
+- 175 부산영어방송 Merry Christmas | 마감 2027-01-01, 발표 2027-01-05, 피자30·치킨30, 댓글·폼 제출 확인, 발표대기 https://www.youtube.com/post/UgkxJMWA7qFA6M6FwEC-xFa_L3tErZfqnZDZ
+- 176 대상그룹 대상 한 컷 EP.02 | 마감 12-20, 발표 12-21, 총30명, 발표대기 https://www.youtube.com/watch?v=my1UWIjP7LM
+- 177 경남TV 미션 홍보해봐서블 11편 | 이벤트 안내 미확인, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=qEJdhsMpTY4
+- 178 페인트잇수다 새해 소망 | 마감 12-20, 발표 12-21, 다이어리 세트50, 댓글 완료·주소 필수 폼 사용자필요 https://www.youtube.com/watch?v=jOAcFmzBbm8
+- 179 영림 댓글 이벤트 | 마감 12-28, 발표 12-29, 배스킨라빈스8, 기존 댓글 확인, 발표대기 https://www.youtube.com/watch?v=77ctT7ilILA
+- 180 교보문고 영감의 땔감 성해나 편 | 마감 12-28, 발표 2027-01-05, 향수20, 발표대기 https://www.youtube.com/watch?v=0SOhN7nvyc0
+- 181 울주군 간절곶 해맞이 소원 | 마감 12-27 18시, 발표 12-30, 편의점1만200, 댓글 완료·인증샷 PDF 보고, 설문 인증샷 필요 사용자필요 https://www.youtube.com/watch?v=H4sdZ_Cd1U0
+- 182 CJ그룹 라이프사피엔스 EP.5 | 마감 12-20, 발표 12-24, 키보드1·티빙2·스타벅스10, 발표대기 https://www.youtube.com/watch?v=8v09w317uUs
+- 183 KAIST 고요 속의 랩실 | 마감 12-23, 발표 12-24, 배스킨라빈스10, 발표대기 https://www.youtube.com/watch?v=3SgeqRfd1Rk
+- 184 한국해양진흥공사 11월 소식 | 마감 12-25, 발표 12-29, 투썸10, 2행시 댓글, 발표대기 https://www.youtube.com/watch?v=3TQ6kW8SxBk
