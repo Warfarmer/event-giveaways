@@ -336,3 +336,10 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - 18 강남라이프 가로세로 낱말퀴즈 | 사용자필요: 주소 필요, 마감 12-20, 발표 1-1, 이마트 3만원 20명 https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html
 - 19 벤타코리아 윈터 빅세일 소문내기 | 사용자필요: 브이투샵 회원가입·댓글 필요, 마감 12-20, 발표 원본 12-22, 커피 20명 https://v2shop.co.kr/winterbigsale/?bmode=view&idx=176897072&t=board
 - 20 대한항공 이시카와현 | 사용자필요: 대한항공 회원 로그인 필요, 마감 12-20, 발표 1-6, 상품권 20명 https://www.koreanair.com/contents/promotion/list/2026/kmq2026
+- 2026-12-20 마무리 제출 결과 (개인정보 미기재)
+- 중앙전파관리소 유튜브 댓글 | 응모완료: 댓글 인증 이미지 첨부 폼 제출 확인 https://blog.naver.com/crms3400/224519128703
+- 전남광주통합특별시 반도체 메가클러스터 | 응모완료: 팔로우 인증 이미지 첨부 폼 제출·참여완료 댓글 확인 https://blog.naver.com/jeonnam-gwangju-city/224484426077
+- 동행복권 복권기금 우수콘텐츠 | 사용자필요: 댓글 인증 화면 인쇄 PDF 저장, 폼 작성해 둠, 댓글 인증 캡처(jpg/png) 첨부 필요 https://blog.naver.com/donghanglottery1004/224506850484 https://form.naver.com/response/6b8lGXyiHzd
+- 어식백세 이달의 수산물 이모지 댓글 | 응모완료: 주소 입력 폼 제출 확인 https://blog.naver.com/korfish01/224494301743
+- 서울시 서초구 새해 소원 | 종료: 주민설문 접수마감 상태 확인 https://seocho.newstool.co.kr/view.php?eid=9072&aid=18685
+- 강남라이프 가로세로 낱말퀴즈 | 응모완료: 정답 입력·주소 입력 제출, 제출 후 폼 초기화 확인 https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html
