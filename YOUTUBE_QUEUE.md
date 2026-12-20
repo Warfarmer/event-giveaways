@@ -303,3 +303,13 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - 192 중소벤처기업부 재도전 폼 인증이미지 첨부 제출완료 (제출확인: 응답이 기록되었습니다)
 
 
+
+- 2026-12-20 확인·응모 결과 (원본 기준)
+- 청년재단 티킼타카 EP.17 댓글이벤트 | 마감 12-20, 발표 12-21 개별 안내, 메가커피 메가리카노 기프티콘, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=fYyqSyEmOek
+- 대전TV 구독 크리스마스 선물 | 마감 12-20, 발표 12-22 개별 문자, 투썸 케이크 3만원권 33명·꿈돌이 바디필로우 20명·꿈돌이 인형 20명, 구독·좋아요·댓글 완료, 폼은 주소·캡처사진 필수라 사용자필요 https://www.youtube.com/post/Ugkx-csPKX52J8Ac_Yy3fJksPgHGVT_R2V0c
+- 한국잡월드 누리집 만족도 조사 | 마감 12-20, 발표 12-23 개별 통지, 올리브영 모바일상품권 2만원 30명, AI 자동응답 제외 조건이라 사용자필요 https://www.koreajobworld.or.kr/boardView.do?bid=1&idx=56310&mid=42
+- 서울교통공사 교통약자석 배려문화 설문 | 마감 12-20, 발표 12-30 누리집, 올리브영 5천원 50명, 인스타그램 프로필 링크 경유 필수라 건너뜀(사용자필요)
+- LG U+ Enterprise U+초정밀측위 퀴즈 | 마감 12-20, 발표 12-22 개별 연락, 올리브영 1만원 10명, 이웃추가·공감·정답 댓글 완료 https://blog.naver.com/lguplusbusiness/224515734924
+- LG U+ Enterprise 프리헷 무인카페 | 마감 12-19 종료, 발표 12-22 댓글, 배달의민족 1만원 10명 https://blog.naver.com/lguplusbusiness/224510889876
+- 하이모 12월 이벤트 올해의 나 한 단어 | 마감 12-20, 발표 12-22 원문 댓글, 네이버페이 1만원 5명, 이웃추가·공감·블로그 공유·댓글 완료 https://blog.naver.com/himoad1/224515500420
+- 모두의 AI 실험실 오케스트라·바이브코딩 이벤트 | 마감 12-28, 발표 추후 공지, 아이패드 프로 11인치 256GB 1명·아이폰 18 프로 256GB 1명·애플워치 GPS 46mm 1명·투썸 커피기프티콘 1만원 100명, 구매 조건은 원본에서 확인 안 됨, 로그인(간편인증 등 본인인증)과 포인트 소진·사용후기·개선점 작성 필요라 사용자필요 https://aitestbed.kr/orchestra-event
