@@ -298,3 +298,8 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - 201 한국어촌어항공단 수산부산물 | 마감 12-22, 발표 12-23, 커피1만20, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=we4m_-wBUr4
 - 202 일팔케이 지원 오늘 뭐함 EP.5 | 마감 12-22, 발표 12-23, 빅맥세트5, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=1C-SCy5-7oI
 - 203 식생활교실 홈페이지 리뉴얼 | 유튜브 원본 미확인, 건너뜀
+
+- 190 김해시TV 폼 인증이미지 첨부 제출완료 (제출확인: 이벤트에 참여해주셔서 감사합니다)
+- 192 중소벤처기업부 재도전 폼 인증이미지 첨부 제출완료 (제출확인: 응답이 기록되었습니다)
+
+
