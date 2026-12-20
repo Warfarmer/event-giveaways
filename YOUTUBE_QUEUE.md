@@ -315,3 +315,24 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - 모두의 AI 실험실 오케스트라·바이브코딩 이벤트 | 마감 12-28, 발표 추후 공지, 아이패드 프로 11인치 256GB 1명·아이폰 18 프로 256GB 1명·애플워치 GPS 46mm 1명·투썸 커피기프티콘 1만원 100명, 구매 조건은 원본에서 확인 안 됨, 로그인(간편인증 등 본인인증)과 포인트 소진·사용후기·개선점 작성 필요라 사용자필요 https://aitestbed.kr/orchestra-event
 
 - 대전TV 구독 크리스마스 선물 | 폼 제출 완료 2026-12-20, 캡처사진 첨부, 확인 화면 '답변이 제출되었습니다', 발표 12-22 개별 문자 https://www.youtube.com/post/Ugkx-csPKX52J8Ac_Yy3fJksPgHGVT_R2V0c
+- 2026-12-20 마감 20건 확인·응모 결과 (원본 기준, 개인정보 미기재)
+- 1 경기도 온라인 여론조사 연말 신규 패널 | 사용자필요: 신규 패널 회원가입 본인인증 필요, 마감 12-20, 발표 원본 12-28, GS25 3천원 1000명 https://survey.gg.go.kr/app/cscenter/view.do?bbsSn=12&bbscttSn=82116
+- 2 성평등가족부 누리집 만족도 | 응모완료: 구글폼 제출 확인, 마감 12-20, 발표 12-24, 커피·제과 1만원 300명 https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do
+- 3 경상남도교육청 SNS 숨은 키워드 | 사용자필요: 인스타그램·페이스북 모두 필수라 건너뜀, 마감 12-20, 발표 12-23, 네이버페이 1만원 240명 https://www.facebook.com/gnepr
+- 4 국민참여재판 응원 댓글 | 사용자필요: 카카오 로그인 패스 지시로 건너뜀, 마감 12-20, 발표 원본 12-24, 메가커피 200명 https://xn--3e0b39ycphhxbiwjool.kr/notices/cheerup_event/
+- 5 서울시 중구 중구광장 만족도 | 사용자필요: 폼에 AI 자동응모 금지 명시, 마감 12-20, 발표 1-1, 이디야 100명 https://pf.kakao.com/_uJSbK/contents/posts/115449551
+- 6 한국장애인문화예술원 이음온라인 설문 | 사용자필요: 폼에 AI 대리응답 금지 명시, 마감 12-20, 발표 12-28, 투썸 100명 https://www.ieum.or.kr/user/notice/view.do?idx=155
+- 7 SOOP 올해의 스트리머 특별상 투표 | 사용자필요: SOOP 로그인·투표 대상 선택 필요, 마감 12-20, 발표 12-26, 문화상품권 100명 https://corp.sooplive.com/media.php?page=news_view&bNo=4108
+- 8 서울시 AI 활용 우수 PPT 투표 | 응모완료: 엠보팅 투표 제출(완료 화면 미표시·제출 후 초기화), 마감 12-20, 발표 12-25, 모바일상품권 100명 https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100269
+- 9 사랑의열매 배분사업 아이디어 공모 소문내기 | 사용자필요: 씽유 회원가입 필요, 마감 12-20, 발표 원본 12-23, 투썸 100명 https://thinkyou.co.kr/event/7716/
+- 10 전남광주통합특별시 반도체 메가클러스터 | 사용자필요: 양쪽 블로그 이웃추가·공감 완료, 폼 팔로우 인증사진(jpg/png) 첨부 필요, 마감 12-20, 발표 12-28, 온누리 3만원 100명 https://blog.naver.com/jeonnam-gwangju-city/224484426077
+- 11 우유자조금 연말 덕담 | 사용자필요: 밀키하우스 로그인·SNS 태그/댓글 인증 필요, 마감 12-20, 발표 12-21, 치즈세트 70명 https://milkyhouse.co.kr/bbs/board.php?bo_table=Event&wr_id=3220
+- 12 인문360 이용 만족도 | 종료: 폼 응답 종료 확인, 마감 12-20, 발표 12-30, 커피 50명 https://inmun360.culture.go.kr/content/636.do?mode=view&page=&cid=2398312
+- 13 동행복권 복권기금 우수콘텐츠 | 사용자필요: 이웃추가·선정 이유 댓글 완료, 폼 댓글 인증샷(jpg/png) 첨부 필요, 마감 12-20, 발표 12-25, CU 5천원 40명 https://blog.naver.com/donghanglottery1004/224506850484
+- 14 어식백세 이달의 수산물 이모지 댓글 | 사용자필요: 공감·이모지 댓글 완료, 폼에 주소 필요, 마감 12-20, 발표 12-22, 굿즈 30명 https://blog.naver.com/korfish01/224494301743
+- 15 중앙전파관리소 유튜브 댓글 | 사용자필요: 유튜브 구독·좋아요·댓글 완료, 폼 댓글 인증샷(jpg/png) 첨부 필요, 마감 12-20, 발표 12-22, 투썸 30명 https://blog.naver.com/crms3400/224519128703 https://youtube.com/shorts/a3vsb5GjpWA
+- 16 서울시 서초구 새해 소원 | 사용자필요: 주소 필요, 마감 12-20, 발표 1-8, 모바일상품권 27명 https://seocho.newstool.co.kr/view.php?eid=9072&aid=18685
+- 17 대한민국 구석구석 오디 만족도 | 사용자필요: 오디 앱 로그인 필요, 마감 12-20, 발표 12-24, 보스 헤드폰 등 23명 https://blog.naver.com/korea_diary/224508632906
+- 18 강남라이프 가로세로 낱말퀴즈 | 사용자필요: 주소 필요, 마감 12-20, 발표 1-1, 이마트 3만원 20명 https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html
+- 19 벤타코리아 윈터 빅세일 소문내기 | 사용자필요: 브이투샵 회원가입·댓글 필요, 마감 12-20, 발표 원본 12-22, 커피 20명 https://v2shop.co.kr/winterbigsale/?bmode=view&idx=176897072&t=board
+- 20 대한항공 이시카와현 | 사용자필요: 대한항공 회원 로그인 필요, 마감 12-20, 발표 1-6, 상품권 20명 https://www.koreanair.com/contents/promotion/list/2026/kmq2026
