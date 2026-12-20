@@ -272,3 +272,29 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - 182 CJ그룹 라이프사피엔스 EP.5 | 마감 12-20, 발표 12-24, 키보드1·티빙2·스타벅스10, 발표대기 https://www.youtube.com/watch?v=8v09w317uUs
 - 183 KAIST 고요 속의 랩실 | 마감 12-23, 발표 12-24, 배스킨라빈스10, 발표대기 https://www.youtube.com/watch?v=3SgeqRfd1Rk
 - 184 한국해양진흥공사 11월 소식 | 마감 12-25, 발표 12-29, 투썸10, 2행시 댓글, 발표대기 https://www.youtube.com/watch?v=3TQ6kW8SxBk
+- 후속1 페인트잇수다 다이어리 | 마감 12-20, 발표 12-21, 다이어리세트50, 폼 제출완료 https://www.youtube.com/watch?v=jOAcFmzBbm8
+- 후속2 박세리의 속사정 | 마감 12-24, 발표 개별연락, 1·5·10등 경품, 폼+첨부 제출완료 https://naver.me/xm0X00sM
+- 후속3 대구누수연구소 달력 | 마감 12-31, 발표 미표시, 달력20, 구독+폼 제출완료 https://www.youtube.com/post/UgkxKibjtf-mXcaYE5F77wpYAdeHifdAdu_X
+- 후속4 동아쏘시오 가그린 | 마감 2027-01-08, 발표 미표시, 세트10, 폼 제출완료 https://naver.me/5LQrKWT6
+- 후속5 서울창업허브 만족도 | 마감 12-30, 발표 미표시, 치킨10·커피50, 설문+첨부 제출완료 https://www.youtube.com/post/UgkxhZc2IRGHGyy8d8uA3soaOUdaOfp5wNSj
+- 후속6 aT 영상퀴즈 | 마감 12-28, 발표 12-30, 뚜레쥬르1만200, 폼+첨부 제출완료 https://www.youtube.com/watch?v=hHbvzJpoM2E
+- 후속7 울주군 간절곶 | 마감 12-27 18시, 발표 12-30, 편의점1만200(유튜브100), 설문+첨부 제출완료 https://form.naver.com/response/AwvifdJ9qM
+- 185 성남TV 이명화 사전 | 마감 12-21, 발표 12-28, 커피쿠폰30, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=61_WtvVSCh8
+- 186 이수엔 다시세움 | 마감 12-31, 발표 2027-01-05, 신세계상품권1만20, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=59agFE2C5xQ
+- 187 부산튜브 G20 유치 | 마감 12-24, 발표 12-28, 네이버페이1만30, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=poMayQbnB7U
+- 188 부산광역시의회 상임위 | 마감 12-20, 발표 12-23, 메가커피1만20, 구독·좋아요·퀴즈댓글 완료 https://www.youtube.com/watch?v=wKd2OXqvvMM
+- 189 현대백화점그룹 현대봉봉단 6화 | 마감 12-23, 발표 12-24, H.Point1만10, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=b2Bsx1wa1N0
+- 190 김해시TV 구독 | 마감 12-20 23시, 발표 12-24, 네이버페이1만135, 구독·좋아요·댓글 완료, 인증캡처 없어 폼 미제출 https://www.youtube.com/watch?v=IQZDM3IYtTE
+- 191 양주시 양주로 가요 | 이벤트 안내 미확인, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=bdE-DFc_CzI
+- 192 중소벤처기업부 재도전 이야기 | 마감 12-24, 발표 12-30, 커피20, 구독·좋아요·댓글 완료, 인증캡처 없어 폼 미제출 https://www.youtube.com/post/Ugkx6WdnY4iTUOqwkwpr0pmtFQfsnNZHcjVl
+- 193 한화솔루션 사랑의열매 | 마감 11-26 종료, 발표 11-28, 우산50·스타벅스20, 건너뜀 https://www.youtube.com/watch?v=fZLOj67jt_w
+- 194 교보문고 오늘부터 1권 | 마감 12-27, 발표 12-29, 드립백20·도서세트5, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=ucjVuNmDsNs
+- 195 족발신선생 사연식탁 EP.08 | 마감 2027-01-08, 발표 2027-01-13, 외식상품권2만10, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=0m6HW6v-DB4
+- 196 하이원 강원FC 캄보디아 | 이벤트 상세 미확인, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=ASvgQnGy9Wg
+- 197 기후에너지환경부 돈기부여 EP.2 | 마감 12-20, 발표 12-24, 네이버페이5천10, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=ovm0kY4mDGM
+- 198 국가평생교육진흥원 모범생 36회 | 마감 12-20, 발표 12-21, 커피5, 구독·좋아요·댓글·폼 제출완료 https://www.youtube.com/watch?v=2rusl6e6l3U
+- 199 NH농협카드 아시아오픈마라톤 | 마감 12-24, 발표 12-31, 스타벅스100, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=8m-FPPKd8gg
+- 200 해볼계룡 엘리프 투어 | 마감 12-23, 발표 12-24, 투썸3·배민1만5·이디야10, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=MYbjUJJXp-Q
+- 201 한국어촌어항공단 수산부산물 | 마감 12-22, 발표 12-23, 커피1만20, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=we4m_-wBUr4
+- 202 일팔케이 지원 오늘 뭐함 EP.5 | 마감 12-22, 발표 12-23, 빅맥세트5, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=1C-SCy5-7oI
+- 203 식생활교실 홈페이지 리뉴얼 | 유튜브 원본 미확인, 건너뜀
