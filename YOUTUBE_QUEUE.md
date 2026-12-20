@@ -313,3 +313,5 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - LG U+ Enterprise 프리헷 무인카페 | 마감 12-19 종료, 발표 12-22 댓글, 배달의민족 1만원 10명 https://blog.naver.com/lguplusbusiness/224510889876
 - 하이모 12월 이벤트 올해의 나 한 단어 | 마감 12-20, 발표 12-22 원문 댓글, 네이버페이 1만원 5명, 이웃추가·공감·블로그 공유·댓글 완료 https://blog.naver.com/himoad1/224515500420
 - 모두의 AI 실험실 오케스트라·바이브코딩 이벤트 | 마감 12-28, 발표 추후 공지, 아이패드 프로 11인치 256GB 1명·아이폰 18 프로 256GB 1명·애플워치 GPS 46mm 1명·투썸 커피기프티콘 1만원 100명, 구매 조건은 원본에서 확인 안 됨, 로그인(간편인증 등 본인인증)과 포인트 소진·사용후기·개선점 작성 필요라 사용자필요 https://aitestbed.kr/orchestra-event
+
+- 대전TV 구독 크리스마스 선물 | 폼 제출 완료 2026-12-20, 캡처사진 첨부, 확인 화면 '답변이 제출되었습니다', 발표 12-22 개별 문자 https://www.youtube.com/post/Ugkx-csPKX52J8Ac_Yy3fJksPgHGVT_R2V0c
