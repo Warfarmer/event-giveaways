@@ -218,3 +218,29 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - 148 해남군의회 SNS 만족도 | 설문 종료
 - 149 양평군 군정홍보 실태조사 | 마감 12-18, 발표 12-23, 종료
 - 151 인디고 크리스마스 선물 | 인스타 필수, 건너뜀
+## 유튜브 전용 2순위 135~159 (2026-12-20, 담당 Muse (이 크롬 프로필))
+- 135 CJ그룹 요즘 그거 어때 5화 | 마감 12-22, 발표 12-28, 빌롱 이용권1·뚜레쥬르2만3·메가커피5, 구독·좋아요·댓글, 발표대기 https://www.youtube.com/watch?v=njydMz50Hh8
+- 136 모아시스 탈모 관리 성적표 | 원본 미발견
+- 137 한국은행 궁금한은 금 매입 | 발표 12-24, 마감·경품 원본 미기재, 구독·좋아요·퀴즈댓글, 발표대기 https://www.youtube.com/watch?v=rbFyuEBoplk
+- 138 LG유플러스 톡톡박사 | 마감 12-28, 인스타 필수, 건너뜀
+- 139 서울창업허브 유튜브 만족도 | 마감 12-30, 60명, 구독 인증 이미지 필요, 사용자필요 https://www.youtube.com/post/UgkxhZc2IRGHGyy8d8uA3soaOUdaOfp5wNSj
+- 140 당첨됐는데 몰라서 못 받은 경품 | 원본 미발견
+- 141 전북특별자치도의회 유튜브에 한마디 | 마감 12-27, 발표 12-29, 네이버10만1·배민5만3·커피25, 발표대기 https://www.youtube.com/watch?v=O47GYu3F_wo
+- 142 금융감독원 금융안전 유형테스트 | 마감 12-21, 발표 12-23, 배민5천, 발표대기 https://www.youtube.com/post/Ugkxzs6xT_vyirtS67bJtU_HKEJtD44HsUo2
+- 143 부산튜브 슬기로운 부산생활 EP.6 | 마감 12-28, 발표 12-31, 다이소 상품권10, 발표대기 https://www.youtube.com/watch?v=eRaTLiTNKTI
+- 144 삼성바이오로직스 프로들의 이중생활 Ep.5 | 마감 12-22, 발표 12-23, 아이스 아메리카노, 발표대기 https://www.youtube.com/watch?v=aN2Y8L4sE78
+- 145 김포시 유튜브 만족도 | 폼 마감, 종료
+- 146 광명시 돔구장 유치 응원 | 마감 12-25, 치킨20·아이스크림100, 댓글 완료·캡처 첨부 폼 필요, 사용자필요 https://www.youtube.com/watch?v=ZrdZn-59Bwg
+- 147 현대위아 위아한 덕후들 EP.1 | 마감 12-22, 투썸 케이크10, 발표일 미기재, 발표대기 https://www.youtube.com/watch?v=VOoZ-Z_Hdr4
+- 148 화성시 유튜브 만족도 | 마감 12-23, 발표 12-25, 50명, 설문 제출 확인, 발표대기 https://www.youtube.com/post/UgkxjoPn8HW3Am8pGoxr1iPCcYZGgit8VuL7
+- 149 LG이노텍 유노텍 EP.3-02 | 마감 12-21, 네이버페이, 발표대기 https://www.youtube.com/watch?v=soyHPuP5_JI
+- 150 LG이노텍 유노텍 EP.3-01 | 마감 12-21, 발표 12월 중 댓글 공지, 네이버페이 1만원권, 발표대기 https://www.youtube.com/watch?v=H2j7HhkU3ls
+- 151 NH농협상호금융 한입금융 EP.8 | 마감 12-22, 발표·경품 미기재, 발표대기 https://www.youtube.com/watch?v=IfWAAUhXr1E
+- 152 고려아연TV 금속공예가상 | 마감 12-25, 네이버페이, 발표대기 https://www.youtube.com/watch?v=dnzYqF_mIng
+- 153 휴넷TV 고인물 고지식 EP.3 | 마감 12-20, 발표 12-22, 메가커피 아메리카노20, 발표대기 https://www.youtube.com/watch?v=a662bkFMNoQ
+- 154 신세계까사 REST HERE, SANTA | 마감 12-20, 발표 12-22, 신세계 상품권3만5·네이버페이1만15, 발표대기 https://www.youtube.com/watch?v=Phj01RBzkKw
+- 155 고용노동부 이제 이 자동차는 제겁니다 | 마감 12-27, 발표 12-30, 네이버페이5천10, 발표대기 https://www.youtube.com/watch?v=uqWu1Diz4J8
+- 156 배민아카데미 식사 트렌드 | 마감 12-25, 발표 대댓글 추후, 배민 상품권1만10, 발표대기 https://www.youtube.com/watch?v=p90K1tz-ITg
+- 157 멘토스 취트키 자소서 폐지 | 원본 영상 확인, 이벤트 안내 미확인, 구독·좋아요·댓글 완료 https://www.youtube.com/watch?v=zK03DvRCsJM
+- 158 대구누수연구소 2027 달력 | 마감 12-31, 발표 마감 후 개별연락, 달력20, 주소 필수 폼, 사용자필요 https://www.youtube.com/post/UgkxKibjtf-mXcaYE5F77wpYAdeHifdAdu_X
+- 159 CU 미미의 미미 애칭 | 마감 12-20, 발표 12-28, CU 모바일상품권1만5, 발표대기 https://www.youtube.com/watch?v=bsaHRGsH73c
