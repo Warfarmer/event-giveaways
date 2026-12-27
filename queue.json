@@ -78,22 +78,11 @@
       "status": "작업 대기"
     },
     {
-      "title": "[위닉스] 위닉스 환풍기 리뷰 영상 댓글 이벤트",
-      "suto_url": "https://www.suto.co.kr/cpevent/679817",
-      "link": "https://forms.gle/7Qg61XN1iYM278wS9",
-      "form_link": "https://forms.gle/7Qg61XN1iYM278wS9",
-      "platform": "홈페이지",
-      "priority_score": 2,
-      "priority_label": "2순위(폼제출)",
-      "deadline": "2026-12-27",
-      "status": "작업 대기"
-    },
-    {
       "title": "[안양시의회] 제10대 안양시의회 전반기 홍보영상+F",
       "suto_url": "https://www.suto.co.kr/cpevent/679815",
-      "link": "https://www.instagram.com/aycouncil/",
-      "form_link": "https://forms.gle/dRUuN5bLsmR4Vop1A",
-      "platform": "인스타그램",
+      "link": "https://www.suto.co.kr/cpevent/679815",
+      "form_link": "",
+      "platform": "홈페이지",
       "priority_score": 2,
       "priority_label": "2순위(폼제출)",
       "deadline": "2026-12-27",
@@ -1004,9 +993,9 @@
     {
       "title": "[씽유] 영화 정가네 새해 첫 입소문 시사회 이벤트",
       "suto_url": "https://www.suto.co.kr/cpevent/679895",
-      "link": "https://youtu.be/WLLtOCnTI94?si=EUZ_c-itI999OdhS",
+      "link": "https://www.suto.co.kr/cpevent/679895",
       "form_link": "",
-      "platform": "유튜브",
+      "platform": "홈페이지",
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-27",
@@ -1070,7 +1059,7 @@
     {
       "title": "[(사)한국수산회] 12월 이달의 수산물 돋보기 퀴즈 이벤트",
       "suto_url": "https://www.suto.co.kr/cpevent/679855",
-      "link": "http://www.korfish.co.kr/",
+      "link": "https://www.suto.co.kr/cpevent/679855",
       "form_link": "",
       "platform": "홈페이지",
       "priority_score": 3,
@@ -1081,7 +1070,7 @@
     {
       "title": "[문화체육관광부] 즐기고 싶은 나만의 K",
       "suto_url": "https://www.suto.co.kr/cpevent/679831",
-      "link": "https://en.koreagrandsale.co.kr/",
+      "link": "https://www.suto.co.kr/cpevent/679831",
       "form_link": "",
       "platform": "홈페이지",
       "priority_score": 3,
@@ -1123,6 +1112,17 @@
       "status": "작업 대기"
     },
     {
+      "title": "[위닉스] 위닉스 환풍기 리뷰 영상 댓글 이벤트",
+      "suto_url": "https://www.suto.co.kr/cpevent/679817",
+      "link": "https://www.suto.co.kr/cpevent/679817",
+      "form_link": "",
+      "platform": "홈페이지",
+      "priority_score": 3,
+      "priority_label": "3순위(SNS/일반)",
+      "deadline": "2026-12-27",
+      "status": "작업 대기"
+    },
+    {
       "title": "[에실로코리아] 연말 댓글 이벤트",
       "suto_url": "https://www.suto.co.kr/cpevent/679810",
       "link": "https://www.suto.co.kr/cpevent/679810",
@@ -1147,9 +1147,9 @@
     {
       "title": "[노브랜드 버거] 크리스마스 메뉴 추천",
       "suto_url": "https://www.suto.co.kr/cpevent/679802",
-      "link": "https://www.instagram.com/nobrandburger.official",
+      "link": "https://www.suto.co.kr/cpevent/679802",
       "form_link": "",
-      "platform": "인스타그램",
+      "platform": "홈페이지",
       "priority_score": 3,
       "priority_label": "3순위(SNS/일반)",
       "deadline": "2026-12-27",
