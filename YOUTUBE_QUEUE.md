@@ -343,3 +343,4 @@ SXlEc25LRHRpcHpydUl3ZzdLQ0U3SnFwSU91TWdPcTRzQ0RycXFucm9aMGdLT3lFbk91NGpPcXpoT3ln
 - 어식백세 이달의 수산물 이모지 댓글 | 응모완료: 주소 입력 폼 제출 확인 https://blog.naver.com/korfish01/224494301743
 - 서울시 서초구 새해 소원 | 종료: 주민설문 접수마감 상태 확인 https://seocho.newstool.co.kr/view.php?eid=9072&aid=18685
 - 강남라이프 가로세로 낱말퀴즈 | 응모완료: 정답 입력·주소 입력 제출, 제출 후 폼 초기화 확인 https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html
+- [진행중] 2026-12-27 봉화군청 분천산타마을 봉화군 유튜브 구독이벤트 Muse(테맛) https://youtu.be/pfTPt5jbp3M
